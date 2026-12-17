@@ -6,6 +6,7 @@ import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
+from http.client import HTTPException
 from pathlib import Path
 from time import sleep
 
@@ -25,7 +26,7 @@ MAX_RESULTS = 100
 API_URL = "https://export.arxiv.org/api/query"
 OAI_URL = "https://oaipmh.arxiv.org/oai"
 OAI_LOOKBACK_DAYS = 14
-OAI_REQUEST_DELAY_SECONDS = 3
+REQUEST_DELAY_SECONDS = 3
 REQUEST_TIMEOUT_SECONDS = 30
 REQUEST_HEADERS = {
     "User-Agent": "QuantumPath/1.0 (https://github.com/Andy-1412-star/quantum-path)",
@@ -43,19 +44,25 @@ def build_query() -> str:
     return f'cat:quant-ph AND ({combined_terms})'
 
 
-def fetch_feed(url: str) -> bytes | None:
+def fetch_feed(url: str, attempts: int = 2) -> bytes | None:
+    """Retry transient failures once. OAI already tries multiple dates."""
     request = urllib.request.Request(url, headers=REQUEST_HEADERS)
-    try:
-        with urllib.request.urlopen(
-            request, timeout=REQUEST_TIMEOUT_SECONDS
-        ) as response:
-            return response.read()
-    except urllib.error.HTTPError as exc:
-        print(f"Request failed: HTTP {exc.code} - {exc.reason}")
-        return None
-    except urllib.error.URLError as exc:
-        print(f"Request failed: {exc.reason}")
-        return None
+    for attempt in range(attempts):
+        try:
+            with urllib.request.urlopen(request, timeout=REQUEST_TIMEOUT_SECONDS) as response:
+                return response.read()
+        except urllib.error.HTTPError as exc:
+            exc.close()
+            print(f"Request failed: HTTP {exc.code} - {exc.reason}")
+            if exc.code not in {408, 500, 502, 503, 504} or exc.headers.get("Retry-After"):
+                return None
+        except (OSError, HTTPException) as exc:
+            # Includes URLError, socket timeouts and incomplete response bodies.
+            print(f"Request failed: {type(exc).__name__}: {exc}")
+        if attempt + 1 < attempts:
+            print(f"Retrying in {REQUEST_DELAY_SECONDS} seconds...")
+            sleep(REQUEST_DELAY_SECONDS)
+    return None
 
 
 def parse_date(date_text: str) -> str:
@@ -77,7 +84,7 @@ def parse_entries(feed_xml: bytes) -> list[dict]:
         root = ET.fromstring(feed_xml)
     except ET.ParseError as exc:
         print(f"Failed to parse XML response: {exc}")
-        sys.exit(1)
+        return []
 
     ns = {"atom": ATOM_NS, "arxiv": ARXIV_NS}
     entries = []
@@ -86,7 +93,7 @@ def parse_entries(feed_xml: bytes) -> list[dict]:
     for entry in root.findall("atom:entry", ns):
         raw_id = extract_text(entry.find("atom:id", ns))
         arxiv_id = raw_id.rsplit("/", 1)[-1]
-        if not arxiv_id or arxiv_id in seen_ids:
+        if "/abs/" not in raw_id or not arxiv_id or arxiv_id in seen_ids:
             continue
 
         seen_ids.add(arxiv_id)
@@ -224,7 +231,7 @@ def fetch_oai_entries() -> list[dict]:
 
     for days_ago in range(OAI_LOOKBACK_DAYS):
         if days_ago:
-            sleep(OAI_REQUEST_DELAY_SECONDS)
+            sleep(REQUEST_DELAY_SECONDS)
 
         day = today - timedelta(days=days_ago)
         params = {
@@ -236,7 +243,7 @@ def fetch_oai_entries() -> list[dict]:
         }
         request_url = f"{OAI_URL}?{urllib.parse.urlencode(params)}"
         print(f"Fetching OAI records for {day.isoformat()}...")
-        feed = fetch_feed(request_url)
+        feed = fetch_feed(request_url, attempts=1)
         if feed is None:
             continue
 
@@ -254,8 +261,11 @@ def has_existing_data(output_path: Path) -> bool:
     try:
         with output_path.open("r", encoding="utf-8") as fp:
             data = json.load(fp)
-        return isinstance(data, list) and bool(data)
-    except (OSError, json.JSONDecodeError):
+        return isinstance(data, list) and bool(data) and all(
+            isinstance(item, dict) and item.get("id") and item.get("title")
+            for item in data
+        )
+    except (OSError, ValueError):
         return False
 
 
@@ -272,10 +282,8 @@ def save_entries(entries: list[dict], output_path: Path) -> None:
         json.dump(entries, fp, indent=2, ensure_ascii=False)
 
 
-if __name__ == "__main__":
-    repo_root = Path(__file__).resolve().parent.parent
-    output_file = repo_root / "data" / "papers.json"
-
+def update_feed(output_file: Path) -> bool:
+    """Return False when retaining a previous snapshot. Fail without usable data."""
     query = build_query()
     params = {
         "search_query": query,
@@ -290,16 +298,17 @@ if __name__ == "__main__":
     print("Fetching recent quantum computing papers from arXiv...")
     feed = fetch_feed(request_url)
     papers = parse_entries(feed) if feed is not None else []
-    if not papers:
+    if len(papers) < MAX_RESULTS:
+        print(f"Primary feed returned {len(papers)} of {MAX_RESULTS} papers.")
+        sleep(REQUEST_DELAY_SECONDS)
         papers = fetch_oai_entries()
 
     if len(papers) < MAX_RESULTS:
         print(f"Only fetched {len(papers)} papers; expected {MAX_RESULTS}.")
         if has_existing_data(output_file):
-            print("Keeping the existing paper data until arXiv is available again.")
-            sys.exit(0)
-        print("No existing paper data is available to preserve.")
-        sys.exit(1)
+            print("::warning::No complete arXiv feed. Keeping existing papers.json unchanged.")
+            return False
+        raise RuntimeError("No usable paper data is available to preserve.")
 
     papers = sort_entries(papers)
 
@@ -307,4 +316,11 @@ if __name__ == "__main__":
 
     print(f"Fetched {len(papers)} papers.")
     print(f"Saved {len(papers)} papers to {output_file}")
+    return True
 
+
+if __name__ == "__main__":
+    try:
+        update_feed(Path(__file__).resolve().parent.parent / "data" / "papers.json")
+    except RuntimeError as exc:
+        sys.exit(str(exc))

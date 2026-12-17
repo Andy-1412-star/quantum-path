@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 import json
+import re
 from collections import Counter
 from datetime import datetime
 from pathlib import Path
@@ -24,6 +25,8 @@ PLATFORM_RULES = [
             "trapped ion",
             "ion trap",
             "ions",
+            "trapped-ion",
+            "ion-trap",
             "paul trap",
             "motional mode",
             "phonon mode",
@@ -230,6 +233,9 @@ def find_tags(text: str, rules: list[tuple[str, list[str]]]) -> list[str]:
     tags = []
     for tag, keywords in rules:
         for keyword in keywords:
+            # Avoid matching "ions" inside words such as "simulations".
+            if keyword == "ions" and not re.search(r"\bions\b", text):
+                continue
             if keyword.lower() in text:
                 tags.append(tag)
                 break

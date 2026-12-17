@@ -144,7 +144,14 @@ python scripts/score_importance.py     # Score importance (1-5)
 
 ### Automated Updates
 
-Paper data is updated automatically every day at **06:00 UTC** via GitHub Actions (`.github/workflows/update-papers.yml`).
+Paper updates are scheduled daily for **06:00 UTC** via GitHub Actions (`.github/workflows/update-papers.yml`).
+
+The primary query retries transient failures once after three seconds.
+An incomplete or malformed feed triggers the OAI metadata fallback. If neither
+source provides 100 papers, the pipeline warns and skips all processing to
+preserve the previous snapshot. Without usable saved data it exits with an error.
+
+Run offline regression tests with `python -m unittest discover -s tests`.
 
 #### Manual Trigger
 
