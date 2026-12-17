@@ -1,6 +1,6 @@
 'use client';
 
-import { useEffect, useState } from 'react';
+import { use, useEffect, useState } from 'react';
 import Link from 'next/link';
 import type { Paper } from '@/types/paper';
 import type { RouteDefinition } from '@/types/route';
@@ -87,7 +87,8 @@ function getMostCommonTags(papers: Paper[], tagCount: number = 5): string[] {
     .map(([tag]) => tag);
 }
 
-export default function RouteDetailPage({ params }: { params: { slug: string } }) {
+export default function RouteDetailPage({ params }: { params: Promise<{ slug: string }> }) {
+  const { slug } = use(params);
   const [route, setRoute] = useState<RouteDefinition | null>(null);
   const [papers, setPapers] = useState<Paper[]>([]);
   const [relatedPapers, setRelatedPapers] = useState<Paper[]>([]);
@@ -101,7 +102,7 @@ export default function RouteDetailPage({ params }: { params: { slug: string } }
         const routesData = await routesRes.json();
         const allRoutes = Array.isArray(routesData) ? routesData : [];
 
-        const foundRoute = allRoutes.find((r: any) => r.slug === params.slug);
+        const foundRoute = allRoutes.find((r: any) => r.slug === slug);
         if (!foundRoute) {
           setError('not-found');
           setLoading(false);
@@ -136,7 +137,7 @@ export default function RouteDetailPage({ params }: { params: { slug: string } }
     }
 
     loadData();
-  }, [params.slug]);
+  }, [slug]);
 
   if (loading) {
     return (

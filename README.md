@@ -71,7 +71,7 @@ The result: a structured dashboard for tracking quantum computing progress.
 
 | Layer | Technology |
 |-------|-----------|
-| **Frontend** | Next.js 14 + TypeScript + Tailwind CSS |
+| **Frontend** | Next.js 16 + TypeScript + Tailwind CSS |
 | **Data Ingestion** | Python 3.11, arXiv API, urllib |
 | **Data Storage** | Local JSON files (MVP) |
 | **Automation** | GitHub Actions (daily schedule) |
@@ -98,7 +98,7 @@ The result: a structured dashboard for tracking quantum computing progress.
 ## Quick Start
 
 ### Prerequisites
-- Node.js 18+
+- Node.js 20.9+ (24 LTS recommended)
 - Python 3.11+
 - npm or npm.cmd (Windows)
 
