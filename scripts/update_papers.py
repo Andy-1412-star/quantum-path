@@ -2,21 +2,18 @@
 """
 QuantumPath Paper Update Pipeline
 
-Runs the complete data pipeline in the correct order:
-1. fetch_arxiv.py - Fetches papers from arXiv
-2. classify_papers.py - Classifies papers by platform and theme
-3. summarize_papers_basic.py - Generates paper summaries
-
-Usage:
-    python scripts/update_papers.py
-    
-    Or from project root:
-    python scripts/update_papers.py
+Fetch, classify, summarise and score papers.
+Run from the project root with python scripts/update_papers.py.
 """
 
 import subprocess
 import sys
 from pathlib import Path
+
+if __package__:
+    from .fetch_arxiv import update_feed
+else:
+    from fetch_arxiv import update_feed
 
 # Compute project root relative to this script
 SCRIPT_DIR = Path(__file__).resolve().parent
@@ -24,7 +21,6 @@ PROJECT_ROOT = SCRIPT_DIR.parent
 
 # Pipeline steps (relative to project root)
 PIPELINE_STEPS = [
-    ("Fetching papers from arXiv", "scripts/fetch_arxiv.py"),
     ("Classifying papers by platform and theme", "scripts/classify_papers.py"),
     ("Generating paper summaries", "scripts/summarize_papers_basic.py"),
     ("Scoring papers by importance", "scripts/score_importance.py"),
@@ -84,8 +80,16 @@ def main() -> int:
     print("║" + " QuantumPath Paper Update Pipeline ".center(68) + "║")
     print("╚" + "=" * 68 + "╝")
     
-    # Run each step in order
-    for step_number, (step_name, script_path) in enumerate(PIPELINE_STEPS, start=1):
+    print_header(1, "Fetching papers from arXiv")
+    try:
+        if not update_feed(PROJECT_ROOT / "data" / "papers.json"):
+            print("Skipping classification, summaries and scoring.")
+            return 0
+    except (OSError, RuntimeError) as exc:
+        print(f"Paper fetch failed: {exc}", file=sys.stderr)
+        return 1
+
+    for step_number, (step_name, script_path) in enumerate(PIPELINE_STEPS, start=2):
         success = run_step(step_number, step_name, script_path)
         if not success:
             print()
