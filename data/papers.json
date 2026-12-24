@@ -1,8 +1,819 @@
 [
   {
-    "id": "2612.37740v1",
+    "id": "2612.39759v1",
+    "title": "Explicit logarithmic-depth block encodings of the Fermi-Hubbard model",
+    "abstract": "Block encodings are fundamental building blocks of quantum algorithms and often dominate their implementation cost. We construct explicit block encodings of the Fermi-Hubbard model on open chains and rectangular lattices within the Fast One-Qubit Controlled Select LCU (FOQCS-LCU) framework. By encoding Pauli operators directly rather than their term indices, we reduce the SELECT oracle to two Clifford layers and exploit the structure of the fermionic Hamiltonian for efficient ancilla state preparation. Assuming all-to-all connectivity and parallel execution of disjoint gates, our block encodings for an $N$-site model achieve $O(\\log N)$ depth on $O(N)$ qubits, reducing the space-time volume per query from $Θ(N^2)$ for conventional unary-iteration LCU constructions to $O(N\\log N)$ while retaining comparable normalization factors. The circuits require $O(N)$ CNOT gates and $O(N)$ T gates, excluding the synthesis cost of only 8 arbitrary single-qubit rotations, independent of the system size. We give explicit, non-asymptotic resource counts and demonstrate how the modular construction extends to inhomogeneous couplings, long-range hopping, and nearest-neighbor density interactions. Our results demonstrate a systematic approach to exploiting the structure of fermionic Hamiltonians to construct efficient block encodings.",
+    "authors": [
+      "Filippo Della Chiara",
+      "Yizhi Shen",
+      "Martina Nibbi",
+      "Roel Van Beeumen"
+    ],
+    "publishedDate": "2026-12-23T18:59:09+00:00",
+    "updatedDate": "2026-12-23T18:59:09+00:00",
+    "arxivId": "2612.39759v1",
+    "url": "https://arxiv.org/abs/2612.39759v1",
+    "pdfUrl": "https://arxiv.org/pdf/2612.39759v1",
+    "source": "arXiv",
+    "platformTags": [
+      "General / Other"
+    ],
+    "themeTags": [
+      "Quantum Algorithms"
+    ],
+    "summaryShort": "Block encodings are fundamental building blocks of quantum algorithms and often dominate their implementation cost.",
+    "summaryLong": "What it does: Block encodings are fundamental building blocks of quantum algorithms and often dominate their implementation cost.\n\nWhy it matters: It is relevant to computational applications of quantum devices.",
+    "importanceScore": 1,
+    "importanceReasons": [
+      "No strong importance signals detected by the rule-based scorer."
+    ]
+  },
+  {
+    "id": "2612.39580v1",
+    "title": "Approximate Nash equilibria in zero-sum games via Heisenberg-scaling quantum estimation",
+    "abstract": "Approximate Nash equilibria of zero-sum games underlie linear programming, robust optimization and adversarial learning, with equilibrium error measured by the duality gap, the sum of the players' maximal gains from unilateral deviation. By exploiting the Heisenberg scaling of quantum expectation value estimation, we give a hybrid classical-quantum algorithm that computes an $ε$-approximate equilibrium of an $n\\times m$ bounded-entry game with $\\tilde{O}((n+m)ε^{-4/3})$ entry queries. To our knowledge, this is the first entry-query algorithm for general bounded-entry zero-sum games to improve on the $ε^{-2}$ accuracy dependence of classical sampling in a regime where its query bound is sublinear in $nm$. We also show that any quantum entry-oracle algorithm returning classical $ε$-approximate equilibria requires $Ω(\\sqrt{\\max(n,m)\\min(n,m,1/ε)})$ entry queries in the worst case.",
+    "authors": [
+      "Antonio Sannia",
+      "Barbara Jasser",
+      "Seth Lloyd",
+      "Roberto Menta"
+    ],
+    "publishedDate": "2026-12-23T17:33:17+00:00",
+    "updatedDate": "2026-12-23T17:33:17+00:00",
+    "arxivId": "2612.39580v1",
+    "url": "https://arxiv.org/abs/2612.39580v1",
+    "pdfUrl": "https://arxiv.org/pdf/2612.39580v1",
+    "source": "arXiv",
+    "platformTags": [
+      "General / Other"
+    ],
+    "themeTags": [
+      "Quantum Algorithms"
+    ],
+    "summaryShort": "Approximate Nash equilibria of zero-sum games underlie linear programming, robust optimization and adversarial learning, with equilibrium error measured by the duality gap, the sum of the players' maximal gains from unil...",
+    "summaryLong": "What it does: Approximate Nash equilibria of zero-sum games underlie linear programming, robust optimization and adversarial learning, with equilibrium error measured by the duality gap, the sum of the players' maximal gains from unil...\n\nWhy it matters: It is relevant to computational applications of quantum devices.",
+    "importanceScore": 1,
+    "importanceReasons": [
+      "No strong importance signals detected by the rule-based scorer."
+    ]
+  },
+  {
+    "id": "2612.39378v1",
+    "title": "Variational quantum optimization with qudit correlation encoding",
+    "abstract": "Efficient use of limited quantum resources is essential for extending variational quantum computation to large combinatorial optimization problems. In this work, we develop high-dimensional correlation encoding (HDCE), which uses the enlarged local operator basis of qudits to represent binary variables through the signs of multiqudit correlations. At fixed carrier count and correlation order, the uniform-generator encoding capacity grows quadratically with local dimension. Grouped readout in common local eigenbases uses only a linearly growing number of measurement settings. To examine how this increased encoding capacity translates into optimization performance, we construct a variational qutrit solver for MaxCut and study the balance between solution quality and quantum resource requirements. The implementation represents hundreds of binary variables with small qutrit registers and achieves comparable cut quality to its qubit counterpart using fewer physical carriers and logical entangling gates. The circuit-depth and finite-shot studies further characterize how circuit and measurement resources support the quality of the decoded solutions. These results show high-dimensional correlations is a resource for expanding the scale of variational optimization with compact quantum registers.",
+    "authors": [
+      "XinZhu Liu",
+      "JunLi Jiang",
+      "YanHan Yang",
+      "Xue Yang",
+      "MingXing Luo"
+    ],
+    "publishedDate": "2026-12-23T15:46:40+00:00",
+    "updatedDate": "2026-12-23T15:46:40+00:00",
+    "arxivId": "2612.39378v1",
+    "url": "https://arxiv.org/abs/2612.39378v1",
+    "pdfUrl": "https://arxiv.org/pdf/2612.39378v1",
+    "source": "arXiv",
+    "platformTags": [
+      "General / Other"
+    ],
+    "themeTags": [
+      "General Theory"
+    ],
+    "summaryShort": "Efficient use of limited quantum resources is essential for extending variational quantum computation to large combinatorial optimization problems.",
+    "summaryLong": "What it does: Efficient use of limited quantum resources is essential for extending variational quantum computation to large combinatorial optimization problems.\n\nWhy it matters: The work is relevant to broader quantum computing research and helps contextualize progress in the field.",
+    "importanceScore": 1,
+    "importanceReasons": [
+      "No strong importance signals detected by the rule-based scorer."
+    ]
+  },
+  {
+    "id": "2612.39327v1",
+    "title": "Measurement-efficient hybrid quantum-classical reservoir computing on a Rydberg processor",
+    "abstract": "Quantum reservoir computers are often defined by quantum dynamics producing exact expectation values of observables, although estimating these on hardware requires many repeated measurements. This sampling cost is critical in autonomous forecasting, where measurement errors propagate through the feedback loop. We study how the feature map sets the sampling requirement in a hybrid reservoir that couples a globally driven neutral-atom register to classical recurrent memory. On a standard benchmark for forecasting chaotic dynamics, the conventional expectation-value feature map (EV-QRC) is highly sensitive to finite-sampling noise. We propose a discrete-Fourier-transform feature map (DFT-QRC), which builds nonlinear features directly from the measurement record and is approximately a function of single-atom outcome probabilities. In emulation, we uncover a trade-off between forecast horizon and measurement cost: exact EV-QRC gives the longest forecasts, but matching it by sampling is prohibitively expensive even for the shallowest circuit; DFT-QRC forecasts less far but needs only tens to a thousand shots per time step. We demonstrate its feasibility on Pasqal's Fresnel processor, running both training and autonomous prediction with eight-atom registers multiplexed on a 48-atom array. The map from measurement record to features is therefore a design parameter of quantum reservoir computing, to be chosen jointly with the input encoding to suit the available measurement budget.",
+    "authors": [
+      "Filip Wudarski",
+      "Lorenzo Moro",
+      "Evan Philip",
+      "Shaheen Acheche",
+      "Antonio Sannia",
+      "Roberta Zambrini",
+      "Antonio A. Gentile",
+      "Davide Venturelli"
+    ],
+    "publishedDate": "2026-12-23T15:19:01+00:00",
+    "updatedDate": "2026-12-23T15:19:01+00:00",
+    "arxivId": "2612.39327v1",
+    "url": "https://arxiv.org/abs/2612.39327v1",
+    "pdfUrl": "https://arxiv.org/pdf/2612.39327v1",
+    "source": "arXiv",
+    "platformTags": [
+      "Neutral Atoms / Rydberg"
+    ],
+    "themeTags": [
+      "General Theory"
+    ],
+    "summaryShort": "Quantum reservoir computers are often defined by quantum dynamics producing exact expectation values of observables, although estimating these on hardware requires many repeated measurements.",
+    "summaryLong": "What it does: Quantum reservoir computers are often defined by quantum dynamics producing exact expectation values of observables, although estimating these on hardware requires many repeated measurements.\n\nWhy it matters: The work is relevant to atom-array quantum computing and quantum simulation.",
+    "importanceScore": 2,
+    "importanceReasons": [
+      "Mentions logical qubits, surface codes, or fault tolerance."
+    ]
+  },
+  {
+    "id": "2612.39180v1",
+    "title": "Mpemba Effect in Quantum Chaotic Systems: Mechanisms from Typical Thermalization to State-Resolved Relaxation",
+    "abstract": "The presence or absence of thermalization from a non-equilibrium initial state in a closed quantum system is well captured by adherence to the eigenstate thermalization hypothesis (ETH), which can be understood via an effective description of a system in terms of random matrix theory (RMT). Of more recent interest has been describing the key mechanisms that control the timescales of thermalization. The quantum Mpemba effect (QME) occurs precisely when these timescales vary in a counter-intuitive manner, whereby initially further from equilibrium 'hotter' states equilibrate faster than 'cooler' states. We show that for two RMT descriptions valid in different regimes, differing mechanisms for the Mpemba effect can be identified. Typical thermalization, which completely randomizes the eigenvectors and keeps only the energy distribution of the preparation, predicts that local observables relax according to the same law as the survival probability of the initial state; it then also relates the trace-distance QME to its intrinsic, information-geometric counterpart. Beyond the typicality regime, for broader preparations, or those with strongly structured energy distributions, we develop a state-resolved RMT description of the Mpemba effect through the energy-dependent local density of states and its overlap with the initial state. Our results are numerically tested on spin systems achievable in trapped-ion experiments, namely the multimode quantum Rabi model and a long-range Ising model.",
+    "authors": [
+      "Yavor M. Yordanov",
+      "Venelin P. Pavlov",
+      "Peter A. Ivanov",
+      "Charlie Nation"
+    ],
+    "publishedDate": "2026-12-23T14:20:03+00:00",
+    "updatedDate": "2026-12-23T14:20:03+00:00",
+    "arxivId": "2612.39180v1",
+    "url": "https://arxiv.org/abs/2612.39180v1",
+    "pdfUrl": "https://arxiv.org/pdf/2612.39180v1",
+    "source": "arXiv",
+    "platformTags": [
+      "Trapped Ions"
+    ],
+    "themeTags": [
+      "Many-Body Physics"
+    ],
+    "summaryShort": "The presence or absence of thermalization from a non-equilibrium initial state in a closed quantum system is well captured by adherence to the eigenstate thermalization hypothesis (ETH), which can be understood via an ef...",
+    "summaryLong": "What it does: The presence or absence of thermalization from a non-equilibrium initial state in a closed quantum system is well captured by adherence to the eigenstate thermalization hypothesis (ETH), which can be understood via an ef...\n\nWhy it matters: The work is relevant to high-control trapped-ion quantum computing platforms. It is relevant to understanding correlations and collective quantum behavior.",
+    "importanceScore": 1,
+    "importanceReasons": [
+      "No strong importance signals detected by the rule-based scorer."
+    ]
+  },
+  {
+    "id": "2612.39102v1",
+    "title": "Experimental Demonstration of Quantum Optimization by Decoded Quantum Interferometry",
+    "abstract": "Optimization problems constitute one of the most important potential use cases of quantum computers, due to their wide applicability in industry and science. Recently, a new approach to quantum optimization called Decoded Quantum Interferometry (DQI) [Jordan et al., Nature 646, 831 (2025)] was developed, showing a superpolynomial speedup over best known classical methods for the optimal polynomial intersection problem. In this paper, we perform a proof-of-principle experimental demonstration of the DQI algorithm for the two variable, three clause max-XORSAT problem. We show that the DQI algorithm correctly identifies the optimal configuration for all problem instances, giving the highest probability output for the solution state with high statistical confidence.",
+    "authors": [
+      "Wei-Ming Zhu",
+      "Jan Ljubas",
+      "Tian-Ci Tian",
+      "De-Tao Jiang",
+      "Tim Byrnes",
+      "He-Liang Huang"
+    ],
+    "publishedDate": "2026-12-23T13:36:52+00:00",
+    "updatedDate": "2026-12-23T13:36:52+00:00",
+    "arxivId": "2612.39102v1",
+    "url": "https://arxiv.org/abs/2612.39102v1",
+    "pdfUrl": "https://arxiv.org/pdf/2612.39102v1",
+    "source": "arXiv",
+    "platformTags": [
+      "General / Other"
+    ],
+    "themeTags": [
+      "General Theory"
+    ],
+    "summaryShort": "Optimization problems constitute one of the most important potential use cases of quantum computers, due to their wide applicability in industry and science.",
+    "summaryLong": "What it does: Optimization problems constitute one of the most important potential use cases of quantum computers, due to their wide applicability in industry and science.\n\nWhy it matters: The work is relevant to broader quantum computing research and helps contextualize progress in the field.",
+    "importanceScore": 2,
+    "importanceReasons": [
+      "Mentions logical qubits, surface codes, or fault tolerance."
+    ]
+  },
+  {
+    "id": "2612.39055v1",
+    "title": "A Single Packing Swap Can Enable Universal Quantum Computation in Compressed QAOA",
+    "abstract": "Can exchanging two labels on the same Pauli axis enable universal computation from a stationary input? For each integer $k\\ge 1$ and each zero-input circuit over Hadamard, $\\mathsf{T}$ and controlled NOT, a uniform compiler produces a connected bounded-degree graph with positive integer weights and two packings of three labels per qubit. In one packing the input is a common eigenvector of cost and mixer. Exchanging two $X$ labels preserves the input and mixer. One simultaneous cost pulse then prepares the circuit output to trace distance at most $1/k$. The graph carries the program. For $L$ linear in the number of wires plus gates, the pulse takes time $Θ(Lk)$ at unit maximum interaction strength. For linearly bounded integer weights in binary, deciding whether the fixed pulse at $k=32$ improves the cut decoded from Pauli means is PromiseBQP-complete under the promise of a stationary reference and all post-exchange margins at least $1/8$. On the reduction instances a classical three-label flip already improves the cut. An application removes this loophole: on a family compiled from an integer, exchanging two $X$ labels in a packing produced by a coloring rule decodes an optimal cut over an interval of angles, and every cut above the Goemans-Williamson baseline yields the factorization.",
+    "authors": [
+      "Emilio Semre",
+      "Steven Frankel"
+    ],
+    "publishedDate": "2026-12-23T13:09:20+00:00",
+    "updatedDate": "2026-12-23T13:09:20+00:00",
+    "arxivId": "2612.39055v1",
+    "url": "https://arxiv.org/abs/2612.39055v1",
+    "pdfUrl": "https://arxiv.org/pdf/2612.39055v1",
+    "source": "arXiv",
+    "platformTags": [
+      "General / Other"
+    ],
+    "themeTags": [
+      "Quantum Algorithms",
+      "Quantum Compilation"
+    ],
+    "summaryShort": "Can exchanging two labels on the same Pauli axis enable universal computation from a stationary input?",
+    "summaryLong": "What it does: Can exchanging two labels on the same Pauli axis enable universal computation from a stationary input?\n\nWhy it matters: It is relevant to computational applications of quantum devices.",
+    "importanceScore": 1,
+    "importanceReasons": [
+      "No strong importance signals detected by the rule-based scorer."
+    ]
+  },
+  {
+    "id": "2612.38905v1",
+    "title": "Quadratic quantum speedups for static AND/OR search in polynomial space",
+    "abstract": "Many polynomial-space exact algorithms for constraint optimisation search an AND/OR tree. They fix variables until the instance splits into independent sub-problems, solve these recursively and add their optima. Examples are AND/OR search over pseudo-trees and the fastest such algorithms for Max-Cut on sparse graphs. Quantum backtracking searches a single tree in the square root of its size, but it cannot add the optima of independent sub-problems. We show that when the branching depends only on the constraint graph and the tree is searched in full, a quantum algorithm takes the square root of the classical time up to a polynomial factor, with bounded error and in polynomial space, for every height and bit length. The key ingredient is an exact maximum-finding transducer whose cost is independent of the bit length, composed with a constant factor only where the sub-problem size at least halves, at most $\\log_2 n$ times along a path. Given a pseudo-tree of depth $t$ and fixed $k$, weighted Max $k$-CSP thus takes quantum time $r^{t/2}\\mathrm{poly}(n,b,r)$ for $n$ variables with $r$ values and $b$-bit integer scores. With independent black-box sub-problems, depth $d$ needs $Ω(r^{d/2})$ queries. As an application, Edwards' separator trees with Gaspers' bisections give weighted Max-Cut on cubic graphs in time $1.0642^n\\mathrm{poly}(b)$, the square root of the best known polynomial-space bound among classical algorithms polynomial in the bit length.",
+    "authors": [
+      "Mathurin Verclytte",
+      "Johannes Jakubik"
+    ],
+    "publishedDate": "2026-12-23T11:45:50+00:00",
+    "updatedDate": "2026-12-23T11:45:50+00:00",
+    "arxivId": "2612.38905v1",
+    "url": "https://arxiv.org/abs/2612.38905v1",
+    "pdfUrl": "https://arxiv.org/pdf/2612.38905v1",
+    "source": "arXiv",
+    "platformTags": [
+      "General / Other"
+    ],
+    "themeTags": [
+      "Quantum Algorithms"
+    ],
+    "summaryShort": "Many polynomial-space exact algorithms for constraint optimisation search an AND/OR tree.",
+    "summaryLong": "What it does: Many polynomial-space exact algorithms for constraint optimisation search an AND/OR tree.\n\nWhy it matters: It is relevant to computational applications of quantum devices.",
+    "importanceScore": 1,
+    "importanceReasons": [
+      "No strong importance signals detected by the rule-based scorer."
+    ]
+  },
+  {
+    "id": "2612.38827v1",
+    "title": "Mechanical phase sensitivity and optical robustness across the local--nonlocal crossover in thermal Rydberg--EIT media",
+    "abstract": "A relative change below $10^{-3}$ in the closest approach of two Rydberg atoms can produce a motion-induced correction of several radians to the accumulated Rydberg interaction phase. For a four-level gas exhibiting double electromagnetically induced transparency, we derive coupled pair equations from a leading-gradient Wigner expansion and construct a phase-corrected ballistic model with a matched closure for thermal averaging. At fixed density, the ratio of nonlocal to local Kerr magnitudes falls by nearly five orders of magnitude between 1 mK and 400 K, while the nonlocal response peaks near 1 K. The magnitude of the phase-induced change in the nonlocal Kerr coefficient, relative to the matched ballistic nonlocal coefficient, generally increases upon heating, whereas the nonlocal-to-total magnitude ratio decreases. These complementary trends keep the relative phase-induced change in the total Kerr coefficient below approximately $0.11\\%$ in the baseline temperature scan. Thermal population of Doppler-selected resonances and slow ground-state population redistribution explain the crossover. The leading correction from force-free ballistic transport is linear in temperature at low temperatures; in the high-temperature limit, the local and adiabatic nonlocal responses scale as $T^{-1/2}$ and $T^{-1}$, respectively, for integrable kernels with nonzero leading integrals. Relaxation, optical fields, detuning and density provide further control.",
+    "authors": [
+      "Lintian Luo",
+      "Weixuan Gu",
+      "Yan Li"
+    ],
+    "publishedDate": "2026-12-23T10:59:11+00:00",
+    "updatedDate": "2026-12-23T10:59:11+00:00",
+    "arxivId": "2612.38827v1",
+    "url": "https://arxiv.org/abs/2612.38827v1",
+    "pdfUrl": "https://arxiv.org/pdf/2612.38827v1",
+    "source": "arXiv",
+    "platformTags": [
+      "Neutral Atoms / Rydberg"
+    ],
+    "themeTags": [
+      "General Theory"
+    ],
+    "summaryShort": "A relative change below $10^{-3}$ in the closest approach of two Rydberg atoms can produce a motion-induced correction of several radians to the accumulated Rydberg interaction phase.",
+    "summaryLong": "What it does: A relative change below $10^{-3}$ in the closest approach of two Rydberg atoms can produce a motion-induced correction of several radians to the accumulated Rydberg interaction phase.\n\nWhy it matters: The work is relevant to atom-array quantum computing and quantum simulation.",
+    "importanceScore": 1,
+    "importanceReasons": [
+      "No strong importance signals detected by the rule-based scorer."
+    ]
+  },
+  {
+    "id": "2612.38815v1",
+    "title": "MBQuIDE: An interactive editor for measurement-based quantum computing",
+    "abstract": "We introduce MBQuIDE, a web-based interactive editor for the design and analysis of measurement-based quantum computation (MBQC). The editor provides an intuitive interface for visualizing measurement patterns using a compact graph representation, while simultaneously displaying flow properties essential for deterministic computation. MBQuIDE supports both conversions from quantum circuits to measurement patterns as well as constructing measurement patterns from scratch via an interactive drag-and-drop interface. Leveraging a high-performance C++ backend, MBQuIDE facilitates the application of flow-preserving rewrite rules and offers a responsive visual simulation of measurement-based quantum computations. By combining powerful computational capabilities with an accessible user experience, MBQuIDE may serve as a valuable resource for researchers seeking to design and optimize MBQC patterns, as well as for students learning the principles of measurement-based quantum computing.",
+    "authors": [
+      "Adrian Mülthaler",
+      "Korbinian Staudacher"
+    ],
+    "publishedDate": "2026-12-23T10:48:56+00:00",
+    "updatedDate": "2026-12-23T10:48:56+00:00",
+    "arxivId": "2612.38815v1",
+    "url": "https://arxiv.org/abs/2612.38815v1",
+    "pdfUrl": "https://arxiv.org/pdf/2612.38815v1",
+    "source": "arXiv",
+    "platformTags": [
+      "General / Other"
+    ],
+    "themeTags": [
+      "General Theory"
+    ],
+    "summaryShort": "We introduce MBQuIDE, a web-based interactive editor for the design and analysis of measurement-based quantum computation (MBQC).",
+    "summaryLong": "What it does: We introduce MBQuIDE, a web-based interactive editor for the design and analysis of measurement-based quantum computation (MBQC).\n\nWhy it matters: The work is relevant to broader quantum computing research and helps contextualize progress in the field.",
+    "importanceScore": 1,
+    "importanceReasons": [
+      "No strong importance signals detected by the rule-based scorer."
+    ]
+  },
+  {
+    "id": "2612.38802v1",
+    "title": "Digital Adiabatic Doping of the Fermi-Hubbard Model",
+    "abstract": "Preparing low-entropy states of the doped Fermi-Hubbard model remains a longstanding challenge, hindering access to the competing orders relevant to high-$T_c$ cuprates. Digital quantum simulation offers a programmable and potentially fault-tolerant path into this low-energy regime. Here, using the Derby-Klassen compact encoding, we develop a digital adiabatic protocol for doping a half-filled Mott insulator through local-potential modulation. Matrix-product-state simulations demonstrate that moderate evolution times yield pronounced Luttinger-liquid signatures in a 196-site ring and antiphase stripe correlations on four-leg ladders up to $24\\times4$ sites, reaching excitation energy densities $\\lesssim 10^{-2}t$ (with hopping amplitude $t$). For a $24\\times24$ lattice at the classical simulation frontier, implementing this protocol requires $1693$ logical qubits and $7.4\\times10^6$ non-Clifford T gates, a gate count two to three orders of magnitude below fault-tolerant benchmarks for RSA-2048 factoring and FeMoco quantum chemistry. These results thus highlight the promise of fault-tolerant digital adiabatic evolution for probing strongly correlated quantum orders.",
+    "authors": [
+      "Dong Chen",
+      "Xin-Xin Yang",
+      "Yangsen Ye",
+      "Xiaopeng Li"
+    ],
+    "publishedDate": "2026-12-23T10:42:00+00:00",
+    "updatedDate": "2026-12-23T10:42:00+00:00",
+    "arxivId": "2612.38802v1",
+    "url": "https://arxiv.org/abs/2612.38802v1",
+    "pdfUrl": "https://arxiv.org/pdf/2612.38802v1",
+    "source": "arXiv",
+    "platformTags": [
+      "General / Other"
+    ],
+    "themeTags": [
+      "Quantum Error Correction",
+      "Fault-Tolerant Quantum Computing",
+      "Quantum Simulation"
+    ],
+    "summaryShort": "Preparing low-entropy states of the doped Fermi-Hubbard model remains a longstanding challenge, hindering access to the competing orders relevant to high-$T_c$ cuprates.",
+    "summaryLong": "What it does: Preparing low-entropy states of the doped Fermi-Hubbard model remains a longstanding challenge, hindering access to the competing orders relevant to high-$T_c$ cuprates.\n\nWhy it matters: It is relevant to reliable logical qubits and improved quantum reliability. It is relevant to simulating quantum many-body systems.",
+    "importanceScore": 3,
+    "importanceReasons": [
+      "Related to quantum error correction or fault-tolerant quantum computing.",
+      "Mentions logical qubits, surface codes, or fault tolerance."
+    ]
+  },
+  {
+    "id": "2612.38797v1",
+    "title": "Stacked-plane neutral-atom architecture for efficient fault-tolerant execution: Instruction-set-level capabilities of a megaquop instance",
+    "abstract": "Fault-tolerant quantum computers perform syndrome extraction continuously. We propose a neutral-atom architecture designed to make the syndrome extraction cycle simple, efficient, and scalable. Atoms sit in planes stacked along the third dimension, each plane equipped with its own set of controls, which spatially separates atom loading, readout, and processing. Every ancilla then makes the same short hop between planes, whatever the size of the array. Instead of fixed zones, selective sequential illumination of strips of atoms enables high-fidelity entangling gates with strip-level addressability. The architecture is independent of the error-correcting code used for fault-tolerant execution. We describe a concrete instance of the architecture, a megaquop-capable processor holding up to 100 distance-7 surface-code patches, and define its programming layer with a companion logical instruction set architecture (ISA). With this ISA, we evaluate the fault-tolerant arithmetic capability of the processor: we compile adders and magic-state factories at increasing levels of detail, from Clifford+T logical circuits to synchronized ISA programs, and find the largest computation allowed by the processor. Within a failure probability of $10^{-2}$, the processor runs a 22-bit adder in 3.6s. The same methodology applies to any architecture described by such an ISA. Because the architecture is independent of the code, high-rate codes would make the processor more cost-efficient.",
+    "authors": [
+      "Antoine Cornillot",
+      "Paul Rousset-Rouard",
+      "Evan Philip",
+      "Henrique Silverio",
+      "Pauline Mathiot",
+      "Victor Onofre",
+      "Igor O. Sokolov",
+      "François-Marie Le Régent",
+      "Loic Henriet",
+      "Mourad Beji",
+      "Philippe Faist",
+      "Pascal Scholl",
+      "Louis Vignoli"
+    ],
+    "publishedDate": "2026-12-23T10:36:50+00:00",
+    "updatedDate": "2026-12-23T10:36:50+00:00",
+    "arxivId": "2612.38797v1",
+    "url": "https://arxiv.org/abs/2612.38797v1",
+    "pdfUrl": "https://arxiv.org/pdf/2612.38797v1",
+    "source": "arXiv",
+    "platformTags": [
+      "General / Other"
+    ],
+    "themeTags": [
+      "Quantum Error Correction",
+      "Fault-Tolerant Quantum Computing",
+      "Quantum Algorithms",
+      "Benchmarking"
+    ],
+    "summaryShort": "Fault-tolerant quantum computers perform syndrome extraction continuously.",
+    "summaryLong": "What it does: Fault-tolerant quantum computers perform syndrome extraction continuously.\n\nWhy it matters: It is relevant to reliable logical qubits and improved quantum reliability. It is relevant to computational applications of quantum devices.",
+    "importanceScore": 3,
+    "importanceReasons": [
+      "Related to quantum error correction or fault-tolerant quantum computing.",
+      "Mentions logical qubits, surface codes, or fault tolerance."
+    ]
+  },
+  {
+    "id": "2612.38735v1",
+    "title": "Deploying Tensor Network classifiers on IBM quantum computers",
+    "abstract": "We deploy a predictor for the full 10-class MNIST handwritten digits dataset and the Fashion-MNIST dataset on the latest Nighthawk R2 ibm_phoenix chip, setting a new record on reported test accuracies from quantum inference. To that end, we develop Quantum Tree Tensor Networks (QTTN) for standard Quantum Machine Learning (QML) applications, leveraging their unique architecture to enable dynamical reuse of qubits. This allows for trading circuit width against depth and consequently addressing quantum problems that were previously beyond the reach of NISQ hardware capabilities. As circuits are trained classically, keeping the QTTN's bond dimension low confines the depth of the transpiled circuits to practical bounds, albeit at the cost of the models' expressivity. Mapped to quantum hardware, we achieve test accuracies of 88.2% and 75.9%, for the MNIST and Fashion-MNIST dataset, respectively. To the best of our knowledge, these are the highest numbers reported to date achieved via quantum inference, indicating that QTTNs are a viable path for scaling QML beyond toy problems on current NISQ devices.",
+    "authors": [
+      "Maximilian R. Scharf",
+      "Carlo Divari",
+      "Gino Bishop",
+      "Timo Felser",
+      "Marco Trenti"
+    ],
+    "publishedDate": "2026-12-23T09:52:22+00:00",
+    "updatedDate": "2026-12-23T09:52:22+00:00",
+    "arxivId": "2612.38735v1",
+    "url": "https://arxiv.org/abs/2612.38735v1",
+    "pdfUrl": "https://arxiv.org/pdf/2612.38735v1",
+    "source": "arXiv",
+    "platformTags": [
+      "General / Other"
+    ],
+    "themeTags": [
+      "Quantum Machine Learning"
+    ],
+    "summaryShort": "We deploy a predictor for the full 10-class MNIST handwritten digits dataset and the Fashion-MNIST dataset on the latest Nighthawk R2 ibm_phoenix chip, setting a new record on reported test accuracies from quantum infere...",
+    "summaryLong": "What it does: We deploy a predictor for the full 10-class MNIST handwritten digits dataset and the Fashion-MNIST dataset on the latest Nighthawk R2 ibm_phoenix chip, setting a new record on reported test accuracies from quantum infere...\n\nWhy it matters: The work is relevant to broader quantum computing research and helps contextualize progress in the field.",
+    "importanceScore": 2,
+    "importanceReasons": [
+      "Mentions logical qubits, surface codes, or fault tolerance."
+    ]
+  },
+  {
+    "id": "2612.38655v1",
+    "title": "An Efficient Classical Algorithm for Computing Magic in Weighted Hypergraph States, with Applications to T-Count Estimation",
+    "abstract": "Quantum hypergraph states can serve as a key resource for measurement-based quantum computing (MBQC). Here, we investigate quantum magic in weighted hypergraph states through the lens of Stabilizer Rényi Entropy (SRE). We demonstrate that the SRE for a complete $k$-uniform weighted hypergraph is efficiently computable in $\\mathcal{O}(n^7)$ time, enabling a detailed analysis of magic scaling across hypergraph with varying uniformity degree. Furthermore, using the Choi--Jamiołkowski isomorphism, we show that the normalized Choi state of a weighted hypergraph unitary is Clifford-equivalent to the associated hypergraph state. This correspondence yields SRE-based lower bounds on the $T$-count of weighted hypergraph unitaries that admit exact Clifford+$T$ synthesis. Finally, we evaluate the magic of the quantum Fourier transform (QFT) through its Choi state and derive upper bounds on the stabilizer fidelity of states generated by a single weighted hyperedge.",
+    "authors": [
+      "Fansen Candra Funata",
+      "William E. Salazar",
+      "Kwek Leong Chuan"
+    ],
+    "publishedDate": "2026-12-23T09:12:35+00:00",
+    "updatedDate": "2026-12-23T09:12:35+00:00",
+    "arxivId": "2612.38655v1",
+    "url": "https://arxiv.org/abs/2612.38655v1",
+    "pdfUrl": "https://arxiv.org/pdf/2612.38655v1",
+    "source": "arXiv",
+    "platformTags": [
+      "General / Other"
+    ],
+    "themeTags": [
+      "Benchmarking"
+    ],
+    "summaryShort": "Quantum hypergraph states can serve as a key resource for measurement-based quantum computing (MBQC).",
+    "summaryLong": "What it does: Quantum hypergraph states can serve as a key resource for measurement-based quantum computing (MBQC).\n\nWhy it matters: The work is relevant to broader quantum computing research and helps contextualize progress in the field.",
+    "importanceScore": 1,
+    "importanceReasons": [
+      "No strong importance signals detected by the rule-based scorer."
+    ]
+  },
+  {
+    "id": "2612.38476v1",
+    "title": "End-to-end inverse design of 3D printed micro ion traps for quantum computing",
+    "abstract": "Ion traps are a leading platform for scalable quantum computers. State-of-the-art implementations use surface traps that are highly scalable but suffer from reduced depth, lower frequencies, and greater noise compared to macroscopic 3D traps. Recently, 3D printed micro ion traps have emerged as a compelling alternative that retains the benefits of both approaches and opens up a large 3D design space difficult to explore with conventional design methods. Here we demonstrate end-to-end freeform inverse design of 3D printed micro ion traps. We directly minimize two qubit gate infidelity by co-designing electrode geometries and gate protocols, combining GPU-accelerated simulation with a differentiable ten-channel error model. We realize infidelity reductions of 5.1-8.2 relative to heuristic designs and fabricate the optimized structures. These results demonstrate the potential of freeform inverse design acting directly on high-level performance metrics for future quantum hardware.",
+    "authors": [
+      "Nathaniel Morrison",
+      "Kento Taniguchi",
+      "Abhinav Parakh",
+      "Xujia He",
+      "Nathaniel Q. Burdick",
+      "Xiaoxing Xia",
+      "Hartmut Häffner",
+      "Eric Y. Ma"
+    ],
+    "publishedDate": "2026-12-23T07:20:30+00:00",
+    "updatedDate": "2026-12-23T07:20:30+00:00",
+    "arxivId": "2612.38476v1",
+    "url": "https://arxiv.org/abs/2612.38476v1",
+    "pdfUrl": "https://arxiv.org/pdf/2612.38476v1",
+    "source": "arXiv",
+    "platformTags": [
+      "Trapped Ions"
+    ],
+    "themeTags": [
+      "Benchmarking"
+    ],
+    "summaryShort": "Ion traps are a leading platform for scalable quantum computers.",
+    "summaryLong": "What it does: Ion traps are a leading platform for scalable quantum computers.\n\nWhy it matters: The work is relevant to high-control trapped-ion quantum computing platforms.",
+    "importanceScore": 2,
+    "importanceReasons": [
+      "Mentions logical qubits, surface codes, or fault tolerance."
+    ]
+  },
+  {
+    "id": "2612.38422v1",
+    "title": "Statistical Mechanics of Quantum Weight Enumerator Polynomials: Spin Mapping I",
+    "abstract": "We show that stabilizer code quantum weight enumerator polynomials can be mapped to classical statistical mechanics partition functions. We provide a general procedure for mapping the Shor-Laflamme, double, and complete weight enumerators based on the tensor enumerator formalism which converts the enumerators to partition functions of classical spin Hamiltonians with local gauge constraints. Using the mapping, enumerators of one dimensional systems can be computed efficiently and analytically using transfer matrix methods. As examples, we show that enumerators of the GHZ state and the Choi-Jamiolkowski dual of iceberg codes can be written as 1d Ising models. The 1d cluster state is mapped to the 1d $\\mathbb{Z}_2$ gauge theory where the Wilson line can be identified with Pauli flow in the corresponding tensor network. In two dimensional systems, we determine the precise spin models of the toric/surface code double, Shor-Laflamme, and complete enumerators. The first corresponds to two decoupled 2d Ising models while the last two map to the symmetric eight-vertex models where the 2d Ising models are coupled. Building on the well-known analytic solutions of these spin models, we provide the analytic solution of the toric code double enumerator and its low weight expansion series. We then examine the 2d cluster states and find that their enumerators can be mapped to (coupled) plaquette models with external fields. We provide the low weight series expansion for up to size $20\\times 20$ using tensor networks. Finally, we show that coset enumerators of Pauli errors with non-trivial syndromes map to Hamiltonians with disorder, completing the connection with the other well-known statistical mechanics mappings for quantum error correcting codes.",
+    "authors": [
+      "Pierce Wickenden",
+      "Julianna Kelley",
+      "Brad Lackey",
+      "ChunJun Cao"
+    ],
+    "publishedDate": "2026-12-23T06:25:56+00:00",
+    "updatedDate": "2026-12-23T06:25:56+00:00",
+    "arxivId": "2612.38422v1",
+    "url": "https://arxiv.org/abs/2612.38422v1",
+    "pdfUrl": "https://arxiv.org/pdf/2612.38422v1",
+    "source": "arXiv",
+    "platformTags": [
+      "General / Other"
+    ],
+    "themeTags": [
+      "Quantum Error Correction",
+      "Quantum Algorithms",
+      "Many-Body Physics"
+    ],
+    "summaryShort": "We show that stabilizer code quantum weight enumerator polynomials can be mapped to classical statistical mechanics partition functions.",
+    "summaryLong": "What it does: We show that stabilizer code quantum weight enumerator polynomials can be mapped to classical statistical mechanics partition functions.\n\nWhy it matters: It is relevant to reliable logical qubits and improved quantum reliability. It is relevant to computational applications of quantum devices. It is relevant to understanding correlations and collective quantum behavior.",
+    "importanceScore": 3,
+    "importanceReasons": [
+      "Related to quantum error correction or fault-tolerant quantum computing.",
+      "Mentions logical qubits, surface codes, or fault tolerance."
+    ]
+  },
+  {
+    "id": "2612.38381v1",
+    "title": "Quantum Error Correction in Quiver Gauge Theories",
+    "abstract": "Motivated by recent work relating non-stabilizerness (\"magic\") to back-reaction in holographic codes, we ask what happens in a skewed stabilizer code when its skew, the small rotation that gives it magic, is gauged. The skew is absorbed into a Gauss constraint, and a non-abelian constraint supplies the area operator of tensor networks with bulk gauge symmetry. We consider quiver gauge theories of D3-branes at Calabi-Yau singularities, where the Gauss law and F-term conditions select the protected chiral operators, and we take the space they span as a code, defined for every quiver gauge theory. The simplest codes with a non-abelian constraint are spaces of intertwiners: exact codes with a logical area operator. At rank two, quiver code states are superpositions of spin networks. We define non-local magic without a Pauli group as the tripartite part $\\mathfrak m$ of the skew. The proto-area depends on the logical entropy at second order in the skew; when the skew leaves the supports of the reference state, this comes from sectors that state does not occupy. On the bonds of a tensor network, quiver cells give a Ryu-Takayanagi formula whose state-dependent part sums the area operators of the cut cells. An orbifold quiver taken as a lattice gives a radial direction within one code, in which the skew of a region follows the number of its plaquettes rather than its boundary, numerically. Seiberg duality can change the correctable errors and wall crossing changes the code. For $\\mathbb C^3/\\mathbb Z_3$ the Berry curvature of the codes over the marginal deformation is given at leading order by a closed formula, has Chern numbers independent of the rank and is not of $tt^*$ type. In a skewed code the defect of the JLMS relation is the Bregman divergence of minus the proto-area, and the response of the proto-area to a skew differs in form and in order from the displacement of an extremal cut.",
+    "authors": [
+      "Mark Raugas"
+    ],
+    "publishedDate": "2026-12-23T05:39:55+00:00",
+    "updatedDate": "2026-12-23T05:39:55+00:00",
+    "arxivId": "2612.38381v1",
+    "url": "https://arxiv.org/abs/2612.38381v1",
+    "pdfUrl": "https://arxiv.org/pdf/2612.38381v1",
+    "source": "arXiv",
+    "platformTags": [
+      "Topological Quantum Computing"
+    ],
+    "themeTags": [
+      "Quantum Error Correction"
+    ],
+    "summaryShort": "Motivated by recent work relating non-stabilizerness (\"magic\") to back-reaction in holographic codes, we ask what happens in a skewed stabilizer code when its skew, the small rotation that gives it magic, is gauged.",
+    "summaryLong": "What it does: Motivated by recent work relating non-stabilizerness (\"magic\") to back-reaction in holographic codes, we ask what happens in a skewed stabilizer code when its skew, the small rotation that gives it magic, is gauged.\n\nWhy it matters: The work is relevant to fault-tolerant approaches based on topology. It is relevant to reliable logical qubits and improved quantum reliability.",
+    "importanceScore": 3,
+    "importanceReasons": [
+      "Related to quantum error correction or fault-tolerant quantum computing.",
+      "Mentions logical qubits, surface codes, or fault tolerance."
+    ]
+  },
+  {
+    "id": "2612.38376v1",
+    "title": "Achieving New Efimov Scaling Laws via Density-of-States Engineering",
+    "abstract": "Universal few-body bound states have attracted considerable attention in atomic and nuclear physics because their spectra obey scaling laws that are insensitive to microscopic details. In the celebrated Efimov effect, the binding energies of an infinite tower of three-body bound states decrease exponentially with the level index $n$. Subsequent studies uncovered the semisuper and super Efimov effects, in which the binding energies decrease exponentially with $n^2$ and doubly exponentially with $n$, respectively. A central question is whether three-body spectra can exhibit universal scaling laws beyond these three cases. In this Letter, we address this question by considering two identical bosons interacting resonantly with a third particle at a single point in two dimensions. Using a renormalization group analysis, we demonstrate that logarithmic corrections to the local densities of states induced by long-range hopping and a local potential give rise to five new scaling laws. In four cases, which we collectively call the modified semisuper Efimov effect, the binding energies decrease exponentially with $n^2\\ln n$, $n^2(\\ln n)^2$, $n^4$, or $n^4(\\ln n)^4$. Remarkably, in the fifth case, the binding energies decrease triply exponentially with $n$, a phenomenon termed the hyper Efimov effect. We demonstrate these predictions by numerically solving the three-body bound-state equation. Our results reveal an intriguing connection between the single-particle spectrum and few-body universality, opening new avenues for realizing exotic bound states in quantum simulators.",
+    "authors": [
+      "Ning Sun",
+      "Pengfei Zhang"
+    ],
+    "publishedDate": "2026-12-23T05:34:16+00:00",
+    "updatedDate": "2026-12-23T05:34:16+00:00",
+    "arxivId": "2612.38376v1",
+    "url": "https://arxiv.org/abs/2612.38376v1",
+    "pdfUrl": "https://arxiv.org/pdf/2612.38376v1",
+    "source": "arXiv",
+    "platformTags": [
+      "General / Other"
+    ],
+    "themeTags": [
+      "Quantum Simulation"
+    ],
+    "summaryShort": "Universal few-body bound states have attracted considerable attention in atomic and nuclear physics because their spectra obey scaling laws that are insensitive to microscopic details.",
+    "summaryLong": "What it does: Universal few-body bound states have attracted considerable attention in atomic and nuclear physics because their spectra obey scaling laws that are insensitive to microscopic details.\n\nWhy it matters: It is relevant to simulating quantum many-body systems.",
+    "importanceScore": 1,
+    "importanceReasons": [
+      "No strong importance signals detected by the rule-based scorer."
+    ]
+  },
+  {
+    "id": "2612.38320v1",
+    "title": "Spectrally multiplexed and scalable sources of pure single photons in thin-film lithium niobate",
+    "abstract": "Pure and indistinguishable single photons are essential for optical quantum communication, computing, and networking. Spontaneous photon-pair generation offers a versatile route to heralded single photons, but spectral correlations, multiphoton emission and limited scalability have hindered its use in large-scale quantum systems. Here we demonstrate high-purity and spectrally multiplexed heralded single-photon sources on a wafer-scale thin-film lithium niobate (TFLN) platform, at telecommunication wavelengths. Up to four spectral channels are realized by combining ferroelectric domain engineering with integrated polarization beam splitter-rotators for efficient photon separation and photonic wire bonds for robust optical interfacing. Our sources exhibit a state-of-the-art heralded second-order correlation of $g_h^{(2)}(0)=3.6\\times10^{-4}$ and a large coincidence-to-accidental ratio of 9290, while maintaining an on-chip aggregated pair generation rate of 39.6 kHz across four spectral channels under low pump power, thus revealing the multiplexing advantage. Unheralded second-order correlations indicate a high spectral purity of 99.0%, while heralded photons from independently fabricated chips are highly indistinguishable with Hong-Ou-Mandel interference visibility of 84.4%. By uniting high-purity photon generation, spectral multiplexing and chip-to-chip reproducibility on a TFLN platform capable of spectral, temporal and polarization control of light, this work enables widespread application of photonic quantum information technologies.",
+    "authors": [
+      "Jiayu Yang",
+      "C. J. Xin",
+      "Donald Witt",
+      "Tong Ge",
+      "Matthew Yeh",
+      "Shengyuan Lu",
+      "Nicholas Townsend",
+      "Chang Jin",
+      "Yunxiang Song",
+      "Letícia S. Magalhães",
+      "Andrea Cordaro",
+      "Xinrui Zhu",
+      "Jack H. Lichtman",
+      "Arthur McClelland",
+      "Amirhassan Shams-Ansari",
+      "Michael G. Raymer",
+      "Brian J. Smith",
+      "Neil Sinclair",
+      "Marko Lončar"
+    ],
+    "publishedDate": "2026-12-23T04:49:25+00:00",
+    "updatedDate": "2026-12-23T04:49:25+00:00",
+    "arxivId": "2612.38320v1",
+    "url": "https://arxiv.org/abs/2612.38320v1",
+    "pdfUrl": "https://arxiv.org/pdf/2612.38320v1",
+    "source": "arXiv",
+    "platformTags": [
+      "Photonic Quantum Computing"
+    ],
+    "themeTags": [
+      "Quantum Communication"
+    ],
+    "summaryShort": "Pure and indistinguishable single photons are essential for optical quantum communication, computing, and networking.",
+    "summaryLong": "What it does: Pure and indistinguishable single photons are essential for optical quantum communication, computing, and networking.\n\nWhy it matters: The work is relevant to optical quantum information processing.",
+    "importanceScore": 3,
+    "importanceReasons": [
+      "Mentions logical qubits, surface codes, or fault tolerance.",
+      "Addresses scaling or large-scale quantum computing architecture."
+    ]
+  },
+  {
+    "id": "2612.38288v1",
+    "title": "Size-accuracy tradeoffs for constant-depth multi-controlled Toffolis with fanouts",
+    "abstract": "Reducing the depth of quantum circuits is of both fundamental and practical interest: shallow circuits probe the limits of parallel quantum computation while minimizing execution time. Recent work has shown that, with unbounded quantum fanout, any quantum unitary can be implemented in constant depth; however, the spacetime efficiency of such constructions, captured by total circuit size, remains poorly understood. Here, we establish size-accuracy tradeoffs for implementing $n$-qubit multi-controlled Toffoli gates (equivalently, quantum OR gates), a key algorithmic subroutine and foundational building block, in the $\\mathrm{QNC}_f^0$ model of constant-depth quantum circuits with unbounded fanout. For exact implementations and approximations with exponentially small error, we prove a superlinear lower bound on total gate arity, even with unrestricted clean ancillas. Our proof generalizes the light-cone argument by expanding large fanouts into branch histories, isolating many disjoint light cones with few history dependencies, and constructing a witness that separates the circuit from the target gate. Conversely, for superpolynomially small coherent error, we construct constant-depth circuits with linear total gate arity via a linear-size compression to a sublinear-size exact OR based on quantum analogs of locally computable small-bias generators. These results resolve open questions of Hoyer and Spalek and of Takahashi and Tani, revealing tradeoffs between circuit size and accuracy in constant-depth quantum computation.",
+    "authors": [
+      "Hengyun Zhou"
+    ],
+    "publishedDate": "2026-12-23T04:19:42+00:00",
+    "updatedDate": "2026-12-23T04:19:42+00:00",
+    "arxivId": "2612.38288v1",
+    "url": "https://arxiv.org/abs/2612.38288v1",
+    "pdfUrl": "https://arxiv.org/pdf/2612.38288v1",
+    "source": "arXiv",
+    "platformTags": [
+      "General / Other"
+    ],
+    "themeTags": [
+      "General Theory"
+    ],
+    "summaryShort": "Reducing the depth of quantum circuits is of both fundamental and practical interest: shallow circuits probe the limits of parallel quantum computation while minimizing execution time.",
+    "summaryLong": "What it does: Reducing the depth of quantum circuits is of both fundamental and practical interest: shallow circuits probe the limits of parallel quantum computation while minimizing execution time.\n\nWhy it matters: The work is relevant to broader quantum computing research and helps contextualize progress in the field.",
+    "importanceScore": 1,
+    "importanceReasons": [
+      "No strong importance signals detected by the rule-based scorer."
+    ]
+  },
+  {
+    "id": "2612.38224v1",
+    "title": "RESQALE: Reducing Bit Precision in Superconducting Qubit Readout",
+    "abstract": "Frequency-division multiplexing lets superconducting qubits share a readout line. The controller must separate the qubit tones in every sample, yet it classifies each qubit only once per readout. In our five-qubit reference design, demodulation requires about 15$\\times$ as many multiplications as the five neural networks combined for a 1000 ns readout. We ask, how many bits per sample does the controller need? Since the classifier draws evidence from an entire trace of noisy samples, readout is tolerant to small errors in individual samples. RESQALE exploits this property to reduce bit precision throughout the readout pipeline,from digitization and demodulation to filtering and classification.\n  Compared with 14-bit ADCs and floating-point processing, RESQALE uses 6-bit ADCs to cut the data rate by 57%, replaces general multiplications in digital demodulation with bit-wise operations, and reduces combined storage for filter coefficients and network weights by up to 73%. Replaying experimental five-qubit recordings [1], we find classification accuracy reduces by only 0.14 percentage points at 1000 ns and by 0.31 percentage points at 250 ns.",
+    "authors": [
+      "Maxwell Phillips",
+      "Chaithanya Naik Mude",
+      "Swamit Tannu"
+    ],
+    "publishedDate": "2026-12-23T03:12:12+00:00",
+    "updatedDate": "2026-12-23T03:12:12+00:00",
+    "arxivId": "2612.38224v1",
+    "url": "https://arxiv.org/abs/2612.38224v1",
+    "pdfUrl": "https://arxiv.org/pdf/2612.38224v1",
+    "source": "arXiv",
+    "platformTags": [
+      "Superconducting Qubits"
+    ],
+    "themeTags": [
+      "General Theory"
+    ],
+    "summaryShort": "Frequency-division multiplexing lets superconducting qubits share a readout line.",
+    "summaryLong": "What it does: Frequency-division multiplexing lets superconducting qubits share a readout line.\n\nWhy it matters: The work is relevant to circuit-based quantum processors.",
+    "importanceScore": 2,
+    "importanceReasons": [
+      "Mentions logical qubits, surface codes, or fault tolerance."
+    ]
+  },
+  {
+    "id": "2612.38061v1",
+    "title": "How continuum analysis guides circuit design for quantum chemistry",
+    "abstract": "Estimating the electronic ground-state energy is a central problem in quantum chemistry. The efficiency of quantum algorithms for this task is typically measured by how their gate complexity scales with the target precision $ε$, the number of electrons $η$, and the number of one-particle basis functions $M$. We develop a quantum algorithm that achieves the Heisenberg scaling of $1/ε$ up to logarithmic factors, with only polylogarithmic dependence on $M$. It also achieves the best known scaling in the number of electrons. In particular, for neutral systems with uniformly separated nuclei of bounded charge, we achieve a subquadratic end-to-end gate complexity of $\\widetilde{\\operatorname O}(η^{5/3}/ε)$, even after accounting for both finite-domain and basis-set errors. Our algorithm is inspired by the continuum analysis of many-body Coulomb systems. A key observation is that, despite the Coulomb singularity, low total energy imposes a quantitative constraint on the kinetic energy. This motivates us to suppress high-energy contributions to the trial state by filtering according to the kinetic energy alone, an operation that can be implemented efficiently in the momentum basis. We show that the continuum estimates underlying this approach remain valid upon discretization, with constants independent of the basis size. More broadly, our work illustrates how mathematical insights into the physics of continuum systems can be translated into computational advantages in quantum circuit design.",
+    "authors": [
+      "Di Fang",
+      "Yu Tong"
+    ],
+    "publishedDate": "2026-12-22T23:41:48+00:00",
+    "updatedDate": "2026-12-22T23:41:48+00:00",
+    "arxivId": "2612.38061v1",
+    "url": "https://arxiv.org/abs/2612.38061v1",
+    "pdfUrl": "https://arxiv.org/pdf/2612.38061v1",
+    "source": "arXiv",
+    "platformTags": [
+      "General / Other"
+    ],
+    "themeTags": [
+      "Quantum Algorithms",
+      "Many-Body Physics"
+    ],
+    "summaryShort": "Estimating the electronic ground-state energy is a central problem in quantum chemistry.",
+    "summaryLong": "What it does: Estimating the electronic ground-state energy is a central problem in quantum chemistry.\n\nWhy it matters: It is relevant to computational applications of quantum devices. It is relevant to understanding correlations and collective quantum behavior.",
+    "importanceScore": 1,
+    "importanceReasons": [
+      "No strong importance signals detected by the rule-based scorer."
+    ]
+  },
+  {
+    "id": "2612.38054v1",
+    "title": "A scanning Purcell camera monitoring neutral atoms in an optical-tweezer array",
+    "abstract": "The operation of a quantum machine requires measurements faster than its quantum resources are depleted, whether through loss of coherence or loss of the qubits. In neutral-atom systems, measurements are conventionally performed by imaging a set of atoms, and the efficiency of photon collection determines the duration. In free space, only a few photons are collected by the imaging optics, requiring each atom to scatter many photons to produce a detectable signal, which makes imaging inherently slow. As each scattered photon imparts recoil, this also induces atom loss. Here, we overcome these limitations by employing a combination of an optical cavity and a movable, tightly focused resonant laser beam as a fast readout tool for an array of tweezer-trapped $^{87}\\mathrm{Rb}$ atoms. Instead of taking a picture of the entire atom array in parallel, the beam sequentially illuminates each trap. Efficient Purcell-enhanced fluorescence collection enables high-fidelity ($F\\geq99.9\\%$) atom detection within at most $15\\,μ\\mathrm{s}$ per trap. Using this information, subsequent atom rearrangements enable the generation of defect-free atom arrays without using a standard camera. The new imaging technique is fast and exhibits a low single-shot atom-loss probability in the $10^{-4}$ range.",
+    "authors": [
+      "Matthias Seubert",
+      "Emanuele Distante",
+      "Gerhard Rempe",
+      "Stephan Welte"
+    ],
+    "publishedDate": "2026-12-22T23:27:40+00:00",
+    "updatedDate": "2026-12-22T23:27:40+00:00",
+    "arxivId": "2612.38054v1",
+    "url": "https://arxiv.org/abs/2612.38054v1",
+    "pdfUrl": "https://arxiv.org/pdf/2612.38054v1",
+    "source": "arXiv",
+    "platformTags": [
+      "Neutral Atoms / Rydberg",
+      "Photonic Quantum Computing"
+    ],
+    "themeTags": [
+      "Benchmarking"
+    ],
+    "summaryShort": "The operation of a quantum machine requires measurements faster than its quantum resources are depleted, whether through loss of coherence or loss of the qubits.",
+    "summaryLong": "What it does: The operation of a quantum machine requires measurements faster than its quantum resources are depleted, whether through loss of coherence or loss of the qubits.\n\nWhy it matters: The work is relevant to atom-array quantum computing and quantum simulation. The work is relevant to optical quantum information processing.",
+    "importanceScore": 1,
+    "importanceReasons": [
+      "No strong importance signals detected by the rule-based scorer."
+    ]
+  },
+  {
+    "id": "2612.38024v1",
+    "title": "Dissipative Bose-Hubbard with atom pair losses and Quantum Trajectories",
+    "abstract": "Local two-body losses connect particle depletion to many-body correlations in ultracold lattice gases. We investigate initially unit-filled one-dimensional Bose--Hubbard lattices of $N_s$ sites with periodic boundaries using direct Lindblad integration, quantum trajectories, and a self-consistent single-site Gutzwiller mean-field description. Direct and trajectory calculations show very good quantitative agreement for occupations, number fluctuations, and condensate occupation per site in small lattices. At a fixed observation time, increasing tunneling produces greater depletion and number fluctuations. For each loss rate, the occupation and fluctuation curves nearly coincide across seven to thirteen sites. Subtracting the finite-size baseline $1/N_s$ from the condensate occupation $f_c$ and dividing by $1-1/N_s$ produces a close collapse of its curves across these sizes at each fixed loss rate. Matrix-free propagation and particle-number sector reduction support efficient calculations, with GPU benchmarks showing runtime reductions of approximately $4$--$33$ and smaller active propagation working sets for trajectories at the reported settings. Our findings point to regimes with suppressed loss and occupation fluctuations, suggesting that control of tunneling, interactions, and dissipation could help stabilize atomic platforms for quantum computing and mitigate relevant noise. The numerical strategies also offer prospects for more efficient simulations of other correlated atomic systems.",
+    "authors": [
+      "Santiago F. Caballero-Benítez",
+      "Alejandro Kunold"
+    ],
+    "publishedDate": "2026-12-22T22:57:39+00:00",
+    "updatedDate": "2026-12-22T22:57:39+00:00",
+    "arxivId": "2612.38024v1",
+    "url": "https://arxiv.org/abs/2612.38024v1",
+    "pdfUrl": "https://arxiv.org/pdf/2612.38024v1",
+    "source": "arXiv",
+    "platformTags": [
+      "General / Other"
+    ],
+    "themeTags": [
+      "Many-Body Physics"
+    ],
+    "summaryShort": "Local two-body losses connect particle depletion to many-body correlations in ultracold lattice gases.",
+    "summaryLong": "What it does: Local two-body losses connect particle depletion to many-body correlations in ultracold lattice gases.\n\nWhy it matters: It is relevant to understanding correlations and collective quantum behavior.",
+    "importanceScore": 2,
+    "importanceReasons": [
+      "Mentions logical qubits, surface codes, or fault tolerance."
+    ]
+  },
+  {
+    "id": "2612.38001v1",
+    "title": "Bound states, resonances and scattering phase shifts in real-time quantum simulations",
+    "abstract": "In the present work, we explore the cost and feasibility of extracting bound states, resonances and scattering phase shifts in real-time quantum simulations from the integrated correlation function approach. A $1+1$D fermion field theory model is adopted to simulate the bound state and resonance effects. Numerical techniques for extracting scattering phase shifts, bound states and resonance peaks from integrated correlation functions are discussed. The synthetic real-time quantum simulation data used for numerical analysis are generated on classical computers with built-in $2\\%$ random noise.",
+    "authors": [
+      "Peng Guo",
+      "Anto Shibu"
+    ],
+    "publishedDate": "2026-12-22T22:24:52+00:00",
+    "updatedDate": "2026-12-22T22:24:52+00:00",
+    "arxivId": "2612.38001v1",
+    "url": "https://arxiv.org/abs/2612.38001v1",
+    "pdfUrl": "https://arxiv.org/pdf/2612.38001v1",
+    "source": "arXiv",
+    "platformTags": [
+      "General / Other"
+    ],
+    "themeTags": [
+      "Quantum Simulation",
+      "Many-Body Physics"
+    ],
+    "summaryShort": "In the present work, we explore the cost and feasibility of extracting bound states, resonances and scattering phase shifts in real-time quantum simulations from the integrated correlation function approach.",
+    "summaryLong": "What it does: In the present work, we explore the cost and feasibility of extracting bound states, resonances and scattering phase shifts in real-time quantum simulations from the integrated correlation function approach.\n\nWhy it matters: It is relevant to simulating quantum many-body systems. It is relevant to understanding correlations and collective quantum behavior.",
+    "importanceScore": 1,
+    "importanceReasons": [
+      "No strong importance signals detected by the rule-based scorer."
+    ]
+  },
+  {
+    "id": "2612.37987v1",
+    "title": "A locking-robust quantum finite element formulation for nearly incompressible elasticity",
+    "abstract": "This manuscript examines how the volume constraint in nearly incompressible elasticity influences the quantum solution of the finite element equations. Interpolating pressure independently of displacement alleviates volumetric locking and leads to an indefinite system of equations. A first-order formulation is developed in which the displacement derivatives enter through maps from the nodes to the integration points. Displacement is represented on a sequence of nested grids, and the lumped mass matrix provides a local scaling for pressure. For a square clamped along one edge, the nonzero eigenvalue magnitudes remain bounded above and away from zero with increasing bulk modulus and mesh refinement, provided the mixed approximation satisfies the inf-sup condition. For a prescribed traction, the normalization required to compute the work on a quantum computer depends on whether the integration point variables are retained. Direct products of the finite element maps give a normalization proportional to the number of auxiliary grids. Retaining the integration point variables reduces this dependence to the square root of the number of grids. Although the smallest nonzero eigenvalue magnitude decreases in the first-order formulation, the reduction in normalization more than compensates for this change on all the meshes examined. Both representations give the same discrete compliance.",
+    "authors": [
+      "K. Solanki"
+    ],
+    "publishedDate": "2026-12-22T22:09:39+00:00",
+    "updatedDate": "2026-12-22T22:09:39+00:00",
+    "arxivId": "2612.37987v1",
+    "url": "https://arxiv.org/abs/2612.37987v1",
+    "pdfUrl": "https://arxiv.org/pdf/2612.37987v1",
+    "source": "arXiv",
+    "platformTags": [
+      "General / Other"
+    ],
+    "themeTags": [
+      "General Theory"
+    ],
+    "summaryShort": "This manuscript examines how the volume constraint in nearly incompressible elasticity influences the quantum solution of the finite element equations.",
+    "summaryLong": "What it does: This manuscript examines how the volume constraint in nearly incompressible elasticity influences the quantum solution of the finite element equations.\n\nWhy it matters: The work is relevant to broader quantum computing research and helps contextualize progress in the field.",
+    "importanceScore": 1,
+    "importanceReasons": [
+      "No strong importance signals detected by the rule-based scorer."
+    ]
+  },
+  {
+    "id": "2612.37819v1",
+    "title": "Scaling up quantum-classical Monte Carlo with symmetry-adapted randomized measurements",
+    "abstract": "Quantum computers can prepare trial states that guide classical auxiliary-field quantum Monte Carlo and thereby reduce its bias. The trial state enters only through its overlaps with Slater determinants, which are estimated from randomized measurements. So far, this readout has been the bottleneck: its classical post-processing becomes prohibitively expensive beyond a few tens of qubits. Here, we show that random orbital rotations, which conserve the particle number, yield complex-valued overlaps without ancillary qubits and admit error mitigation with rigorous guarantees. Rotating the two spin species separately further halves the number of gates and allows errors to be detected in each spin sector. At equal statistical accuracy, these measurements reduce the classical cost by up to three orders of magnitude compared to previous approaches, with the largest gains achieved when few electrons occupy many orbitals. On a superconducting quantum processor, we perform the largest quantum--classical Monte Carlo calculation to date in which the measurement data directly guide the walkers, computing the barrier of a Diels--Alder reaction from trial states prepared on $36$ qubits in a basis of $552$ orbitals. These results pave the way for quantum-enhanced simulations of larger molecules.",
+    "authors": [
+      "Francesco Nappi",
+      "Mirko Arienzo",
+      "David C. Malaspina",
+      "Matthew Kiser",
+      "Martin Kliesch",
+      "Fedor Sǐmkovic"
+    ],
+    "publishedDate": "2026-12-22T19:07:22+00:00",
+    "updatedDate": "2026-12-22T19:07:22+00:00",
+    "arxivId": "2612.37819v1",
+    "url": "https://arxiv.org/abs/2612.37819v1",
+    "pdfUrl": "https://arxiv.org/pdf/2612.37819v1",
+    "source": "arXiv",
+    "platformTags": [
+      "Superconducting Qubits"
+    ],
+    "themeTags": [
+      "Noise Mitigation"
+    ],
+    "summaryShort": "Quantum computers can prepare trial states that guide classical auxiliary-field quantum Monte Carlo and thereby reduce its bias.",
+    "summaryLong": "What it does: Quantum computers can prepare trial states that guide classical auxiliary-field quantum Monte Carlo and thereby reduce its bias.\n\nWhy it matters: The work is relevant to circuit-based quantum processors.",
+    "importanceScore": 1,
+    "importanceReasons": [
+      "No strong importance signals detected by the rule-based scorer."
+    ]
+  },
+  {
+    "id": "2612.37740v2",
     "title": "Fast Quantum Algorithms for Collision Finding Require Exponential Memory",
-    "abstract": "We prove that any quantum algorithm making \\(T\\) queries to a uniformly random function \\(H:[N]\\to[N]\\) and using \\(S\\) qubits of workspace finds a collision with probability at most \\(O(T^{5/2}S/N)\\). From a standard reduction, this also gives a quantum time-space lower bound of \\(T^{5/2}S=Ω(M^2)\\) for solving element distinctness with constant probability on functions $f:[M]\\rightarrow[M^2]$. Our work gives the first improvements in the space-bounded setting over the query-only lower bounds of $T=Ω(N^{1/3})$ and $T=Ω(M^{2/3})$, respectively, and the first time-space lower bounds against general quantum attacks for a natural short-output problem.",
+    "abstract": "We prove that any quantum algorithm making $T$ queries to a uniformly random function $H:[N]\\rightarrow[N]$ and using $S$ qubits of workspace finds a collision with probability at most $O(T^{5/2}S/N)$. From a standard reduction, this also gives a quantum time-space lower bound of $T^{5/2}S=Ω(M^2)$ for solving the element distinctness search problem with constant probability on functions $f:[M]\\rightarrow[M^2]$. Our work gives the first improvements in the space-bounded setting over the query-only lower bounds of $T=Ω(N^{1/3})$ and $T=Ω(M^{2/3})$, respectively, and the first time-space lower bounds against general quantum attacks for a natural short-output problem.",
     "authors": [
       "Matthew Ding",
       "Fangqi Dong",
@@ -12,10 +823,10 @@
       "Mark Zhandry"
     ],
     "publishedDate": "2026-12-22T18:58:18+00:00",
-    "updatedDate": "2026-12-22T18:58:18+00:00",
-    "arxivId": "2612.37740v1",
-    "url": "https://arxiv.org/abs/2612.37740v1",
-    "pdfUrl": "https://arxiv.org/pdf/2612.37740v1",
+    "updatedDate": "2026-12-23T09:41:31+00:00",
+    "arxivId": "2612.37740v2",
+    "url": "https://arxiv.org/abs/2612.37740v2",
+    "pdfUrl": "https://arxiv.org/pdf/2612.37740v2",
     "source": "arXiv",
     "platformTags": [
       "General / Other"
@@ -23,8 +834,8 @@
     "themeTags": [
       "Quantum Algorithms"
     ],
-    "summaryShort": "We prove that any quantum algorithm making \\(T\\) queries to a uniformly random function \\(H:[N]\\to[N]\\) and using \\(S\\) qubits of workspace finds a collision with probability at most \\(O(T^{5/2}S/N)\\).",
-    "summaryLong": "What it does: We prove that any quantum algorithm making \\(T\\) queries to a uniformly random function \\(H:[N]\\to[N]\\) and using \\(S\\) qubits of workspace finds a collision with probability at most \\(O(T^{5/2}S/N)\\).\n\nWhy it matters: It is relevant to computational applications of quantum devices.",
+    "summaryShort": "We prove that any quantum algorithm making $T$ queries to a uniformly random function $H:[N]\\rightarrow[N]$ and using $S$ qubits of workspace finds a collision with probability at most $O(T^{5/2}S/N)$.",
+    "summaryLong": "What it does: We prove that any quantum algorithm making $T$ queries to a uniformly random function $H:[N]\\rightarrow[N]$ and using $S$ qubits of workspace finds a collision with probability at most $O(T^{5/2}S/N)$.\n\nWhy it matters: It is relevant to computational applications of quantum devices.",
     "importanceScore": 1,
     "importanceReasons": [
       "No strong importance signals detected by the rule-based scorer."
@@ -132,17 +943,17 @@
     ]
   },
   {
-    "id": "2612.37608v1",
+    "id": "2612.37608v2",
     "title": "A witness of nonclassical information integration in artificial and living systems",
     "abstract": "A defining feature of many complex systems, from biological brains to artificial neural networks, is their ability to combine information distributed across their constituent parts into a coherent whole. Integrated information seeks to quantify this collective property. A fundamental question then is whether quantum mechanics allows physical systems to integrate information in ways that are inaccessible to classical systems with equivalent local resources. Establishing the presence of quantum processes within individual components is insufficient to answer this question, whilst characterising the complete dynamics of complex networks is generally impractical. Here we introduce an experimentally accessible measure of integrated information, inspired by integrated information theory that was originally introduced in neuroscience as a measure of consciousness, and derive a classical upper bound that is independent of network size and connectivity. For networks with one bit per site, this bound is two bits. We implement a physical experiment on quantum hardware (IBM) and demonstrate a violation of this bound using four superconducting qubits. Two network configurations preserved quantum information along every connection, yet only one exceeded the classical limit on integrated information. We further apply the framework to recordings from pairs of mutually inhibitory crab neurons, showing that integrated information can distinguish between different mechanisms underlying similar patterns of neural activity. Our results establish a route towards experimentally determining whether biological and artificial systems exploit quantum mechanics to achieve forms of information integration that are fundamentally inaccessible to their classical counterparts.",
     "authors": [
       "Daniele Faccio"
     ],
     "publishedDate": "2026-12-22T18:02:14+00:00",
-    "updatedDate": "2026-12-22T18:02:14+00:00",
-    "arxivId": "2612.37608v1",
-    "url": "https://arxiv.org/abs/2612.37608v1",
-    "pdfUrl": "https://arxiv.org/pdf/2612.37608v1",
+    "updatedDate": "2026-12-23T07:29:46+00:00",
+    "arxivId": "2612.37608v2",
+    "url": "https://arxiv.org/abs/2612.37608v2",
+    "pdfUrl": "https://arxiv.org/pdf/2612.37608v2",
     "source": "arXiv",
     "platformTags": [
       "Superconducting Qubits"
@@ -834,7 +1645,7 @@
     ]
   },
   {
-    "id": "2612.35973v1",
+    "id": "2612.35973v2",
     "title": "Near-Heisenberg-limited sensing with two-axis counter-twisting in a single trapped-ion qudit",
     "abstract": "Spin squeezing enables atomic sensors to surpass the standard quantum limit, but its generation must compete with decoherence. In trapped-ion qubits, squeezing typically relies on interactions mediated by shared motion, with coupling strengths suppressed by the Lamb--Dicke parameter. We circumvent this limitation by engineering three nonlinear spin Hamiltonians through stimulated Raman transitions within six levels of a single $^{40}\\mathrm{Ca}^{+}$ ion. Two-axis counter-twisting exploits a dynamical instability to generate $3.39\\,\\mathrm{dB}$ of squeezing in just $4.6\\,μ\\mathrm{s}$. Continued evolution produces non-Gaussian states for which time-reversal readout reveals $5.92\\,\\mathrm{dB}$ of metrological gain after $10.5\\,μ\\mathrm{s}$ of preparation, within $1.1\\,\\mathrm{dB}$ of the Heisenberg limit. This gain witnesses entanglement between the electron's orbital and spin degrees of freedom. We further show theoretically that combining fast local nonlinear control with switchable phonon-mediated interactions accelerates the preparation of metrologically useful many-body states, opening a route to quantum-enhanced precision spectroscopy.",
     "authors": [
@@ -847,10 +1658,10 @@
       "Jameson O'Reilly"
     ],
     "publishedDate": "2026-12-21T22:49:35+00:00",
-    "updatedDate": "2026-12-21T22:49:35+00:00",
-    "arxivId": "2612.35973v1",
-    "url": "https://arxiv.org/abs/2612.35973v1",
-    "pdfUrl": "https://arxiv.org/pdf/2612.35973v1",
+    "updatedDate": "2026-12-23T18:42:15+00:00",
+    "arxivId": "2612.35973v2",
+    "url": "https://arxiv.org/abs/2612.35973v2",
+    "pdfUrl": "https://arxiv.org/pdf/2612.35973v2",
     "source": "arXiv",
     "platformTags": [
       "Trapped Ions"
@@ -2268,984 +3079,6 @@
     "importanceScore": 1,
     "importanceReasons": [
       "No strong importance signals detected by the rule-based scorer."
-    ]
-  },
-  {
-    "id": "2612.31508v1",
-    "title": "Entangling telecom quantum-dot photons on a silicon chip in a deployed network",
-    "abstract": "Quantum networks promise secure communication and the delegation of computations to remote quantum servers. Their nodes must work with existing fibre infrastructure. Quantum dots emit single photons on demand at telecom wavelengths, and silicon photonic chips process photons in a compact, stable and mass-manufacturable way. However, the two have not yet been combined across a deployed network. Here we send single photons from a telecom quantum dot through deployed fibre to a silicon photonic chip in another building. The photons arrive highly indistinguishable, with a two-photon interference visibility of 92.6(4)%. An on-chip gate entangles them into a cluster state with 86.7(11)% fidelity. To our knowledge, this is the first entangling gate on silicon for telecom quantum-dot photons. Using this state, we demonstrate delegated quantum computing as a proof of concept. Our results show that telecom quantum dots and silicon photonics can serve as nodes of fibre-based quantum networks.",
-    "authors": [
-      "Jonas C. J. Zatsch",
-      "Nico Hauser",
-      "Dominik P. Poppe",
-      "Yorick Reum",
-      "Tobias Huber-Loyola",
-      "Andreas T. Pfenning",
-      "Sven Höfling",
-      "Stefanie Barz"
-    ],
-    "publishedDate": "2026-12-18T19:05:22+00:00",
-    "updatedDate": "2026-12-18T19:05:22+00:00",
-    "arxivId": "2612.31508v1",
-    "url": "https://arxiv.org/abs/2612.31508v1",
-    "pdfUrl": "https://arxiv.org/pdf/2612.31508v1",
-    "source": "arXiv",
-    "platformTags": [
-      "Photonic Quantum Computing",
-      "Semiconductor Spin Qubits"
-    ],
-    "themeTags": [
-      "Benchmarking",
-      "Quantum Communication"
-    ],
-    "summaryShort": "Quantum networks promise secure communication and the delegation of computations to remote quantum servers.",
-    "summaryLong": "What it does: Quantum networks promise secure communication and the delegation of computations to remote quantum servers.\n\nWhy it matters: The work is relevant to optical quantum information processing. The work is relevant to scalable solid-state qubit platforms.",
-    "importanceScore": 2,
-    "importanceReasons": [
-      "Describes an experimental platform or processor."
-    ]
-  },
-  {
-    "id": "2612.31499v1",
-    "title": "Reconfigurable four-photon entanglement from a telecom C-band quantum dot",
-    "abstract": "Quantum dots emitting directly in the telecom C-band are a prime photon source for photonic quantum technologies. While the generation of indistinguishable single photons from such devices has been demonstrated, the generation of multi-photon entangled states remains challenging. Here, we use actively demultiplexed single photons from a telecom C-band quantum dot and a fibre-integrated 4x4 multiport splitter to generate postselected four-photon entanglement. By adjusting only single-photon input polarisations, the same setup generates four-photon GHZ and W states and heralded two-photon Bell states. We achieve fidelities of 0.947$\\pm$0.009 to the GHZ state, 0.837$\\pm$0.010 to the W state, and 0.94$\\pm$0.04 and 0.96$\\pm$0.03 to the heralded Bell states. To our knowledge, this is the first generation of genuine four-photon entanglement from a quantum dot emitting directly in the telecom C-band, reaching fidelities previously only achieved with probabilistic photon sources. This paves the way for near-term multi-party quantum technologies in existing fibre networks.",
-    "authors": [
-      "Nico Hauser",
-      "Sebastian Mayer",
-      "Yorick Reum",
-      "Tobias Huber-Loyola",
-      "Andreas T. Pfenning",
-      "Sven Höfling",
-      "Stefanie Barz"
-    ],
-    "publishedDate": "2026-12-18T19:02:02+00:00",
-    "updatedDate": "2026-12-18T19:02:02+00:00",
-    "arxivId": "2612.31499v1",
-    "url": "https://arxiv.org/abs/2612.31499v1",
-    "pdfUrl": "https://arxiv.org/pdf/2612.31499v1",
-    "source": "arXiv",
-    "platformTags": [
-      "Photonic Quantum Computing",
-      "Semiconductor Spin Qubits"
-    ],
-    "themeTags": [
-      "General Theory"
-    ],
-    "summaryShort": "Quantum dots emitting directly in the telecom C-band are a prime photon source for photonic quantum technologies.",
-    "summaryLong": "What it does: Quantum dots emitting directly in the telecom C-band are a prime photon source for photonic quantum technologies.\n\nWhy it matters: The work is relevant to optical quantum information processing. The work is relevant to scalable solid-state qubit platforms.",
-    "importanceScore": 1,
-    "importanceReasons": [
-      "No strong importance signals detected by the rule-based scorer."
-    ]
-  },
-  {
-    "id": "2612.31491v1",
-    "title": "Quantum algorithm for computing radiative opacities of hot dense plasmas",
-    "abstract": "Radiative opacity characterizes energy transport in high-energy-density matter, from the radiation drive of inertial confinement fusion and X-ray free-electron laser experiments to the solar interior near the base of the convection zone. However, discrepancies between measurements and models persist, most prominently for the iron and oxygen opacities measured at the Z facility of Sandia National Laboratories. Classical first-principles methods must average over the large number of contributing electronic configurations, which introduces errors that are difficult to control. We present an end-to-end fault-tolerant quantum algorithm to compute the frequency-resolved dipole strength, and subsequently the opacity, of hot dense plasmas in the linear-response limit. The quantum algorithm relies on the following innovations introduced in this work: a hybrid state-preparation algorithm efficiently loading a thermal reference configuration and a stencil block encoding of the dipole perturbation. Moreover, the dipole spectrum is estimated from the transition-frequency histogram rather than a time-series measurement of the Green's function, improving shot counts at finite temperature. Combining these innovations, we use PennyLane to estimate Toffoli and logical-qubit counts for calculating the opacity of iron and oxygen at the Z facility conditions.",
-    "authors": [
-      "Mason L. Rhodes",
-      "Torin F. Stetina"
-    ],
-    "publishedDate": "2026-12-18T19:00:04+00:00",
-    "updatedDate": "2026-12-18T19:00:04+00:00",
-    "arxivId": "2612.31491v1",
-    "url": "https://arxiv.org/abs/2612.31491v1",
-    "pdfUrl": "https://arxiv.org/pdf/2612.31491v1",
-    "source": "arXiv",
-    "platformTags": [
-      "General / Other"
-    ],
-    "themeTags": [
-      "Fault-Tolerant Quantum Computing",
-      "Quantum Algorithms"
-    ],
-    "summaryShort": "Radiative opacity characterizes energy transport in high-energy-density matter, from the radiation drive of inertial confinement fusion and X-ray free-electron laser experiments to the solar interior near the base of the...",
-    "summaryLong": "What it does: Radiative opacity characterizes energy transport in high-energy-density matter, from the radiation drive of inertial confinement fusion and X-ray free-electron laser experiments to the solar interior near the base of the...\n\nWhy it matters: It is relevant to computational applications of quantum devices.",
-    "importanceScore": 3,
-    "importanceReasons": [
-      "Related to quantum error correction or fault-tolerant quantum computing.",
-      "Mentions logical qubits, surface codes, or fault tolerance."
-    ]
-  },
-  {
-    "id": "2612.31481v1",
-    "title": "Finite-size performance of decoded quantum interferometry",
-    "abstract": "Decoded quantum interferometry (DQI) is a quantum algorithm for combinatorial optimization based on a duality between optimization and coding theory, whose application to the optimal polynomial intersection (OPI) problem suggests an advantage over classical algorithms. While its asymptotic performance is described by the so-called semicircle law, its behavior for finite-size instances has received less attention. In this work, we investigate this finite-size behavior by deriving explicit analytical bounds on the optimal performance of DQI. Under suitable decoding assumptions, the optimal expected performance of DQI is governed by the largest eigenvalue of a tridiagonal matrix. Although this eigenvalue can be computed numerically for any given instance, statements that hold for entire families of instances, such as performance guarantees for all sizes and convergence rates, require analytical bounds. Leveraging a connection to Kravchuk polynomials, we derive an analytical upper bound on this eigenvalue and construct an explicit sine-shaped trial vector yielding an elementary lower bound. Using an Airy-type expansion, we establish that as the number of constraints $m$ tends to infinity, the normalized largest eigenvalue approaches its semicircle-law limit with a leading correction of order $m^{-2/3}$. Our sine lower bound reproduces both this scaling and the parameter dependence of the leading correction, up to a universal constant factor. Applying these results to balanced OPI, we derive an analytical lower bound on the performance gap between DQI and Prange's algorithm. For an explicit family of finite instances over prime fields $\\mathbb{F}_p$, we certify an additive gap in the expected fraction of satisfied constraints exceeding $0.1$ for all primes $p \\geq 83$ and exceeding $0.15$ for all $p \\geq 1009$.",
-    "authors": [
-      "Amir Sasanfar",
-      "Daniel Heineken",
-      "Martin Kliesch"
-    ],
-    "publishedDate": "2026-12-18T19:00:01+00:00",
-    "updatedDate": "2026-12-18T19:00:01+00:00",
-    "arxivId": "2612.31481v1",
-    "url": "https://arxiv.org/abs/2612.31481v1",
-    "pdfUrl": "https://arxiv.org/pdf/2612.31481v1",
-    "source": "arXiv",
-    "platformTags": [
-      "General / Other"
-    ],
-    "themeTags": [
-      "Quantum Algorithms"
-    ],
-    "summaryShort": "Decoded quantum interferometry (DQI) is a quantum algorithm for combinatorial optimization based on a duality between optimization and coding theory, whose application to the optimal polynomial intersection (OPI) problem...",
-    "summaryLong": "What it does: Decoded quantum interferometry (DQI) is a quantum algorithm for combinatorial optimization based on a duality between optimization and coding theory, whose application to the optimal polynomial intersection (OPI) problem...\n\nWhy it matters: It is relevant to computational applications of quantum devices.",
-    "importanceScore": 1,
-    "importanceReasons": [
-      "No strong importance signals detected by the rule-based scorer."
-    ]
-  },
-  {
-    "id": "2612.31347v1",
-    "title": "Highly correlated charge jumps in gamma-irradiated semiconductor quantum devices",
-    "abstract": "Background ionizing radiation is a concern for solid state quantum computing technology due to observations of errors correlated over many superconducting qubits fabricated on the same substrate. The effect of ionizing radiation has not been studied for spin qubits based on semiconductor quantum dots. We perform experiments that show a systematic shift of the loading voltages of a pair of Si/SiGe quantum dot charge sensors when exposed to a source of gamma radiation approximately 1000 times higher than background. The shift is interpreted as originating from the filling of traps near the sensors as bursts of carriers are generated by Compton scattering of gamma rays. Many discrete jumps occur during the shifts, and we find that these jumps are highly correlated between the two sensors, which are separated by 420 nm. After shifting saturates on a timescale of 10 hours, these jumps largely cease. We develop a numerical approach that combines Monte Carlo simulations for charge transport (Geant4/G4CMP) with an electrostatic model of the distribution of correlated jump amplitudes. Our results indicate that the traps inducing the jumps are likely several microns away from the sensors and that multiple traps are filled for each jump. This work lays the groundwork for future research aimed at understanding charge-induced radiation effects in spin qubits.",
-    "authors": [
-      "J. J. Lou",
-      "R. M. Oszwaldowski",
-      "A. R. Mills",
-      "E. Acuna",
-      "M. D. Reed",
-      "J. J. Lutz",
-      "S. Misra",
-      "W. Mengesha",
-      "P. A. Sharma",
-      "D. R. Luhman",
-      "R. M. Jock",
-      "S. G. Carter"
-    ],
-    "publishedDate": "2026-12-18T18:54:08+00:00",
-    "updatedDate": "2026-12-18T18:54:08+00:00",
-    "arxivId": "2612.31347v1",
-    "url": "https://arxiv.org/abs/2612.31347v1",
-    "pdfUrl": "https://arxiv.org/pdf/2612.31347v1",
-    "source": "arXiv",
-    "platformTags": [
-      "Superconducting Qubits",
-      "Semiconductor Spin Qubits"
-    ],
-    "themeTags": [
-      "General Theory"
-    ],
-    "summaryShort": "Background ionizing radiation is a concern for solid state quantum computing technology due to observations of errors correlated over many superconducting qubits fabricated on the same substrate.",
-    "summaryLong": "What it does: Background ionizing radiation is a concern for solid state quantum computing technology due to observations of errors correlated over many superconducting qubits fabricated on the same substrate.\n\nWhy it matters: The work is relevant to circuit-based quantum processors. The work is relevant to scalable solid-state qubit platforms.",
-    "importanceScore": 1,
-    "importanceReasons": [
-      "No strong importance signals detected by the rule-based scorer."
-    ]
-  },
-  {
-    "id": "2612.31343v2",
-    "title": "Flexible quantum error correction in silicon",
-    "abstract": "Quantum computers are expected to solve problems intractable for conventional machines, but their information is fragile. Quantum error-correcting codes address this fragility by encoding information redundantly across many physical qubits and repeatedly checking for errors with multi-qubit measurements that leave the encoded information intact. This requires both many qubits and the ability to realize the specific interactions each code demands. Cryogenically controlled silicon spin qubits can be manufactured and integrated at scale, but their dense wiring requirements steer system designs toward quasi-one-dimensional arrays, raising concerns about whether the requisite interactions are achievable. Here we demonstrate multi-round quantum error correction with three distinct codes (surface, color, and concatenated) on an exchange-only silicon processor whose native swap operation dynamically reconfigures connectivity. We additionally show that leakage can be effectively mitigated and, once detected, converted into more easily corrected erasure errors. We use repetition codes to suppress logical errors to fewer than one per million rounds of syndrome extraction, consistent with an error model parameterized with local characterization data. Finally, complementary stability experiments reveal rare, spatially localized but time-correlated errors that the model does not capture. These results demonstrate that manufacturable silicon arrays can support flexible, repeated error correction, and represent continued progress toward understanding their system-level performance.",
-    "authors": [
-      "IBM Silicon Spin Qubit Team",
-      "Michael Abraham",
-      "Edwin Acuna",
-      "Moonmoon Akmal",
-      "Carter Andrews",
-      "Hussein P. Anton",
-      "Katherine M. Beech",
-      "Aaron J. Bluestone",
-      "Jacob Z. Blumoff",
-      "Matthew G. Borselli",
-      "Brydon Boyd",
-      "Jacob T. Boyer",
-      "Peter D. Brewer",
-      "Steven L. Brown",
-      "Joseph D. Broz",
-      "Steven S. Bui",
-      "Tyler A. Cain",
-      "John B. Carpenter",
-      "Stephen Carr",
-      "Brittany E. Carter",
-      "Faustin W. Carter",
-      "Matthew D. Chambers",
-      "James M. Chappell",
-      "Kevin C. Chen",
-      "Maxwell D. Choi",
-      "Matthew N. H. Chow",
-      "Justin E. Christensen",
-      "Aaron M. Chronister",
-      "Andrew M. Clapper",
-      "Abigail A. Coker",
-      "Michael D. Cornelius",
-      "Gregory M. Crosswhite",
-      "Garrison M. Crouch",
-      "Stanislav Culaclii",
-      "Erik S. Daniel",
-      "Dominic Daprano",
-      "John K. David",
-      "Genalyn S. Devera",
-      "J. P. Dodson",
-      "Charles R. Elliott",
-      "Kevin Eng",
-      "Colin P. Feeney",
-      "David J. Fialkow",
-      "Dylan H. Finestone",
-      "Micha N. Fireman",
-      "Bryan H. Fong",
-      "Trevor M. Fowler",
-      "Richie Y. Fu",
-      "Zachary A. Geiger",
-      "Bradley W. Greene",
-      "Rafael Guerra Fuentes",
-      "Hrayr K. Gurgenian",
-      "Alex Hamill",
-      "Brooke M. Hardesty",
-      "Jim W. Harrington",
-      "Ben M. Harrison",
-      "Alex Hirman",
-      "Donald A. Hitko",
-      "Dominic M. Holloman",
-      "Daniel R. Hulbert",
-      "Jake M. Hundley",
-      "Eric B. Isaacs",
-      "Clayton A. C. Jackson",
-      "Paul C. Jerger",
-      "Barry Johnson",
-      "Aaron M. Jones",
-      "Michael P. Jura",
-      "Adour V. Kabakian",
-      "Tyler Keating",
-      "Joseph Kerckhoff",
-      "Andrey A. Kiselev",
-      "Patrick W. Krantz",
-      "Thaddeus D. Ladd",
-      "Sanaaya Lakdawala",
-      "Elias Lawson-Fox",
-      "Alwina R. Liu",
-      "Manny R. Macias",
-      "Theodore K. Macioce",
-      "Ryan M. Martin",
-      "Daniel S. Matic",
-      "Gavin C. Mazur",
-      "Ryan McGeehan",
-      "Olivia F. Means",
-      "Austin E. Meyer",
-      "Ivan Milosavljevic",
-      "Samuel Mumford",
-      "Tina Niknejad",
-      "Rebecca N. Nishide",
-      "Travis J. Norton",
-      "Andrew Pan",
-      "Winston Pouse",
-      "Eric M. Prophet",
-      "Megan Quach",
-      "Matthew D. Reed",
-      "Marcus D. Rentie",
-      "Alec T. Roberson",
-      "Zechariah Rogers",
-      "Golam Sabbir",
-      "Spencer A. Sager",
-      "Christopher D. Sanborn",
-      "Jonathan S. Sanchez",
-      "Rachel H. Sarmiento",
-      "Christian J. Schnaible",
-      "Cole Scott",
-      "Shay M. Seguin",
-      "Aaron Smith",
-      "Daniel E. Smith",
-      "James D. Soash",
-      "Kevin C. Staley",
-      "Andrea F. Su",
-      "June Suh",
-      "Bo Sun",
-      "Christopher M. Swank",
-      "Noah Swimmer",
-      "Mariano J. Taboada",
-      "Bryan J. Thomas",
-      "Yessica Torres",
-      "Alan Tran",
-      "Ivan Tran",
-      "Tommy P. Tran",
-      "James R. van Meter",
-      "Franklin Vartanian",
-      "Daniel Volya",
-      "Annette L. Wagner",
-      "Daniel R. Ward",
-      "Aaron J. Weinstein",
-      "Abigail L. Wessels",
-      "Thomas V. Westrick",
-      "Evan T. White",
-      "Randall M. White",
-      "Parker Williams",
-      "Catrina E. Wilson",
-      "Courtney P. Wilt",
-      "Matthew C. Wingert",
-      "Jacob H. Yeh",
-      "Clifford S. YoungSciortino",
-      "Andrew Ziegler"
-    ],
-    "publishedDate": "2026-12-18T18:53:17+00:00",
-    "updatedDate": "2026-12-22T18:38:15+00:00",
-    "arxivId": "2612.31343v2",
-    "url": "https://arxiv.org/abs/2612.31343v2",
-    "pdfUrl": "https://arxiv.org/pdf/2612.31343v2",
-    "source": "arXiv",
-    "platformTags": [
-      "Semiconductor Spin Qubits"
-    ],
-    "themeTags": [
-      "Quantum Error Correction"
-    ],
-    "summaryShort": "Quantum computers are expected to solve problems intractable for conventional machines, but their information is fragile.",
-    "summaryLong": "What it does: Quantum computers are expected to solve problems intractable for conventional machines, but their information is fragile.\n\nWhy it matters: The work is relevant to scalable solid-state qubit platforms. It is relevant to reliable logical qubits and improved quantum reliability.",
-    "importanceScore": 3,
-    "importanceReasons": [
-      "Related to quantum error correction or fault-tolerant quantum computing.",
-      "Mentions logical qubits, surface codes, or fault tolerance."
-    ]
-  },
-  {
-    "id": "2612.31330v1",
-    "title": "Computational complexity of sample-based quantum diagonalization",
-    "abstract": "Sample-based quantum diagonalization (SQD) methods estimate ground-state energies by classically diagonalizing a Hamiltonian in a subspace spanned by configurations sampled from a quantum computer. One such algorithm, sample-based Krylov quantum diagonalization (SKQD), admits a convergence guarantee under conditions similar to those for quantum phase estimation, with the additional requirement that the ground state be approximately sparse in a known product basis. This sparsity condition raises the question of whether such methods can outperform classical algorithms for approximating ground states. Here we construct a family of local Hamiltonians for which estimating the ground-state energy to a specified inverse-polynomial accuracy is at least as hard as integer factoring, and show that SKQD achieves that accuracy in polynomial time. More generally, we show that finding a polynomially sized set of configurations on which classical diagonalization certifies low energy is solvable by SKQD and complete for $\\mathsf{FNP} \\cap \\mathsf{FBQP}$, the class of search problems solvable on a quantum computer and verifiable on a classical one. Thus SKQD achieves the full computational power of sample-based methods and can realize any instance of classically verifiable quantum advantage. These hard instances illustrate problem features that can lead to SKQD outperforming classical solvers. We characterize corresponding parameter regimes in which our improved convergence bounds guarantee inverse-polynomial accuracy for SKQD but only constant accuracy for a classical analogue of SKQD, the truncated power method.",
-    "authors": [
-      "Joel Rajakumar",
-      "Su-un Lee",
-      "Riccardo Molteni",
-      "Leo Zhou",
-      "Javier Robledo-Moreno",
-      "Kunal Sharma",
-      "Will Kirby",
-      "Abhinav Deshpande"
-    ],
-    "publishedDate": "2026-12-18T18:48:15+00:00",
-    "updatedDate": "2026-12-18T18:48:15+00:00",
-    "arxivId": "2612.31330v1",
-    "url": "https://arxiv.org/abs/2612.31330v1",
-    "pdfUrl": "https://arxiv.org/pdf/2612.31330v1",
-    "source": "arXiv",
-    "platformTags": [
-      "General / Other"
-    ],
-    "themeTags": [
-      "Quantum Algorithms"
-    ],
-    "summaryShort": "Sample-based quantum diagonalization (SQD) methods estimate ground-state energies by classically diagonalizing a Hamiltonian in a subspace spanned by configurations sampled from a quantum computer.",
-    "summaryLong": "What it does: Sample-based quantum diagonalization (SQD) methods estimate ground-state energies by classically diagonalizing a Hamiltonian in a subspace spanned by configurations sampled from a quantum computer.\n\nWhy it matters: It is relevant to computational applications of quantum devices.",
-    "importanceScore": 2,
-    "importanceReasons": [
-      "Mentions logical qubits, surface codes, or fault tolerance."
-    ]
-  },
-  {
-    "id": "2612.31282v1",
-    "title": "Multimodal Characterization of Interfacial Niobium Silicide in Niobium Superconducting Quantum Devices",
-    "abstract": "As superconducting quantum devices approach coherence limits, elucidation of the microscopic origins of decoherence has become increasingly critical. Among the many superconducting materials and substrates under consideration for quantum computing applications, niobium (Nb) thin films on silicon (Si) substrates have gained significant traction due to the relatively high superconducting transition temperature of Nb and the vast knowledge of Si processing that can be leveraged from the microelectronics industry. However, the Nb/Si buried interfaces are susceptible to interdiffusion, leading to the formation of niobium silicides whose impact on superconducting quantum device performance remains underexplored. Here, we utilize multimodal materials characterization to investigate the evolution of the Nb/Si interface under controlled thermal treatments. Most prominently, scanning transmission electron microscopy and X-ray diffraction reveal a bilayer silicide region that thickens with annealing and ultimately develops NbSi2 crystallites. Despite these substantial interfacial transformations, coplanar waveguide resonators exhibit negligible changes in power-independent microwave loss and only modest increases in two-level system loss at the most extreme annealing conditions. Overall, these results demonstrate that interfacial silicide formation does not constitute a dominant source of microwave loss in Nb superconducting devices, thus informing the development of fabrication strategies that incorporate elevated-temperature processing without compromising quantum coherence.",
-    "authors": [
-      "Dominic P. Goronzy",
-      "Mitchell J. Walker",
-      "Peter G. Lim",
-      "André Vallières",
-      "David A. Garcia-Wetten",
-      "Carlos G. Torres-Castanedo",
-      "Celeo D. Matute Diaz",
-      "Anthony McFadden",
-      "Paul Masih Das",
-      "Nikolay Zhelev",
-      "Michael J. Bedzyk",
-      "Jens Koch",
-      "Vinayak P. Dravid",
-      "Mark C. Hersam"
-    ],
-    "publishedDate": "2026-12-18T18:24:15+00:00",
-    "updatedDate": "2026-12-18T18:24:15+00:00",
-    "arxivId": "2612.31282v1",
-    "url": "https://arxiv.org/abs/2612.31282v1",
-    "pdfUrl": "https://arxiv.org/pdf/2612.31282v1",
-    "source": "arXiv",
-    "platformTags": [
-      "Superconducting Qubits"
-    ],
-    "themeTags": [
-      "General Theory"
-    ],
-    "summaryShort": "As superconducting quantum devices approach coherence limits, elucidation of the microscopic origins of decoherence has become increasingly critical.",
-    "summaryLong": "What it does: As superconducting quantum devices approach coherence limits, elucidation of the microscopic origins of decoherence has become increasingly critical.\n\nWhy it matters: The work is relevant to circuit-based quantum processors.",
-    "importanceScore": 1,
-    "importanceReasons": [
-      "No strong importance signals detected by the rule-based scorer."
-    ]
-  },
-  {
-    "id": "2612.31227v1",
-    "title": "Virtually transparent: a quantum computing framework for tunnelling of the third kind",
-    "abstract": "Tunnelling of the third kind, that is barrier penetration by conversion to a virtual freely-propagating species, is a relativistic field-theoretic effect with no equivalent in single-particle quantum mechanics. We present a quantum-computing framework for simulating this phenomenon non-perturbatively for a scalar Yukawa theory, which we implement using tensor-networks. As it is a process that is controlled by one interaction vertex on each side of the wall, it suggests a new kind of factorised Padé approximant, with one factor per side. The measured non-perturbative transmission is captured by this factorised Pade approximant with striking accuracy. As it is a higher-order effect, it establishes the possibility of precision physics on such platforms.",
-    "authors": [
-      "Steven Abel",
-      "Michael Spannowsky",
-      "Simon Williams"
-    ],
-    "publishedDate": "2026-12-18T17:55:19+00:00",
-    "updatedDate": "2026-12-18T17:55:19+00:00",
-    "arxivId": "2612.31227v1",
-    "url": "https://arxiv.org/abs/2612.31227v1",
-    "pdfUrl": "https://arxiv.org/pdf/2612.31227v1",
-    "source": "arXiv",
-    "platformTags": [
-      "General / Other"
-    ],
-    "themeTags": [
-      "General Theory"
-    ],
-    "summaryShort": "Tunnelling of the third kind, that is barrier penetration by conversion to a virtual freely-propagating species, is a relativistic field-theoretic effect with no equivalent in single-particle quantum mechanics.",
-    "summaryLong": "What it does: Tunnelling of the third kind, that is barrier penetration by conversion to a virtual freely-propagating species, is a relativistic field-theoretic effect with no equivalent in single-particle quantum mechanics.\n\nWhy it matters: The work is relevant to broader quantum computing research and helps contextualize progress in the field.",
-    "importanceScore": 1,
-    "importanceReasons": [
-      "No strong importance signals detected by the rule-based scorer."
-    ]
-  },
-  {
-    "id": "2612.31149v1",
-    "title": "Heisenberg-scaling precision of parameter estimation with uncorrelated non-unitary encoding",
-    "abstract": "In this paper, we demonstrate the existence of a class of open quantum channels whose parallel and uncorrelated application to an ensemble of $N$ qubits achieves Heisenberg Scaling (HS) of the Quantum Fisher Information (QFI), quantifying the precision of estimating a parameter encoded non-unitarily. The determined class of channels comprises rank-2 random unitary channels that guarantees the HS of the extended channel QFI. Using maximally-correlated input state, the extended channel QFI is saturated by any random unitary channels belonging to such a class. The HS is reached not only asymptotically but even for finite $N$ in some parameter regions, whereby the final state after the non-unitary encoding is proven to be genuine multipartite entangled. We also discuss how the existing results of HS for non-unitary encoding can be assessed from our formalism, as well as the quantum simulability of the rank-2 random unitary channel exhibiting HS.",
-    "authors": [
-      "Enrico Trombetti",
-      "Beatrice Donelli",
-      "Stefano Gherardini"
-    ],
-    "publishedDate": "2026-12-18T16:57:30+00:00",
-    "updatedDate": "2026-12-18T16:57:30+00:00",
-    "arxivId": "2612.31149v1",
-    "url": "https://arxiv.org/abs/2612.31149v1",
-    "pdfUrl": "https://arxiv.org/pdf/2612.31149v1",
-    "source": "arXiv",
-    "platformTags": [
-      "General / Other"
-    ],
-    "themeTags": [
-      "General Theory"
-    ],
-    "summaryShort": "In this paper, we demonstrate the existence of a class of open quantum channels whose parallel and uncorrelated application to an ensemble of $N$ qubits achieves Heisenberg Scaling (HS) of the Quantum Fisher Information...",
-    "summaryLong": "What it does: In this paper, we demonstrate the existence of a class of open quantum channels whose parallel and uncorrelated application to an ensemble of $N$ qubits achieves Heisenberg Scaling (HS) of the Quantum Fisher Information...\n\nWhy it matters: The work is relevant to broader quantum computing research and helps contextualize progress in the field.",
-    "importanceScore": 1,
-    "importanceReasons": [
-      "No strong importance signals detected by the rule-based scorer."
-    ]
-  },
-  {
-    "id": "2612.31034v1",
-    "title": "Quantum Networks beyond Graph States",
-    "abstract": "We present a protocol to distribute any quantum state in a quantum network. First, we identify requests to distribute a quantum state with a quantum circuit acting on a known, fixed, input state. Next, we divide the circuit into Clifford and Non-Clifford parts. We associate each sub-circuit with entangled states by using results from measurement-based quantum computing. As a consequence, preparing a quantum state in a network corresponds to executing a distributed circuit via MBQC by consuming entanglement in the network. Using our results we find that graph states suffice to distribute any quantum state, motivating entanglement-based quantum networks based on graph states. For such networks the maximum storage of each node scales linear in the number of nodes of the network. As an application we study distributed quantum computing (DQC), and find that the overall storage in the network scales quadratically in the number of nodes and linear in the nesting-depth of Clifford operations.",
-    "authors": [
-      "Alexander Pirker"
-    ],
-    "publishedDate": "2026-12-18T15:58:40+00:00",
-    "updatedDate": "2026-12-18T15:58:40+00:00",
-    "arxivId": "2612.31034v1",
-    "url": "https://arxiv.org/abs/2612.31034v1",
-    "pdfUrl": "https://arxiv.org/pdf/2612.31034v1",
-    "source": "arXiv",
-    "platformTags": [
-      "General / Other"
-    ],
-    "themeTags": [
-      "Quantum Communication"
-    ],
-    "summaryShort": "We present a protocol to distribute any quantum state in a quantum network.",
-    "summaryLong": "What it does: We present a protocol to distribute any quantum state in a quantum network.\n\nWhy it matters: The work is relevant to broader quantum computing research and helps contextualize progress in the field.",
-    "importanceScore": 1,
-    "importanceReasons": [
-      "No strong importance signals detected by the rule-based scorer."
-    ]
-  },
-  {
-    "id": "2612.30993v2",
-    "title": "Persistent Tor of Quivers",
-    "abstract": "Data on a network often consist of a linear map for every arrow of a quiver. Two paths with the same source and target then give two composite maps, and when the maps come from measurements, the composites agree only approximately. We ask at which tolerance they agree. For each tolerance, we impose on the path algebra the relations between pairs of parallel paths that agree at that tolerance, and we follow the Tor groups of the resulting algebras as the tolerance grows. This yields a barcode, the persistent Tor of the quiver. We prove that the barcode is stable under perturbations of the data and that it is not determined by the numbers of classes of paths. In degree one, with constant coefficients, a bar is a cycle of the underlying graph formed by two parallel paths, and it ends at the tolerance at which the two paths agree. In degree two, with coefficients in simple modules, a bar is a relation between two paths that does not follow from relations between shorter paths. At a fixed tolerance, these groups are described by results of Webb; our results concern their dependence on the tolerance. We work out an example from the calibration of quantum gates: two matrices on a quiver and a copy of them with errors. The long bars of degree two recover the identities between products of the exact matrices, and each identity receives a basis-independent measure of its violation. Finally, we outline applications to freight transport, materials synthesis, and quantum simulation.",
-    "authors": [
-      "Kaiyue He",
-      "Guo-Wei Wei"
-    ],
-    "publishedDate": "2026-12-18T15:40:58+00:00",
-    "updatedDate": "2026-12-21T18:27:23+00:00",
-    "arxivId": "2612.30993v2",
-    "url": "https://arxiv.org/abs/2612.30993v2",
-    "pdfUrl": "https://arxiv.org/pdf/2612.30993v2",
-    "source": "arXiv",
-    "platformTags": [
-      "General / Other"
-    ],
-    "themeTags": [
-      "Quantum Algorithms",
-      "Quantum Simulation",
-      "Quantum Control"
-    ],
-    "summaryShort": "Data on a network often consist of a linear map for every arrow of a quiver.",
-    "summaryLong": "What it does: Data on a network often consist of a linear map for every arrow of a quiver.\n\nWhy it matters: It is relevant to computational applications of quantum devices. It is relevant to simulating quantum many-body systems.",
-    "importanceScore": 1,
-    "importanceReasons": [
-      "No strong importance signals detected by the rule-based scorer."
-    ]
-  },
-  {
-    "id": "2612.30850v1",
-    "title": "Design and Implementation of a Multi-Level Compiler Infrastructure for Quantum Internet Programs running on the Qoala Runtime",
-    "abstract": "Quantum internet applications integrate classical control, local quantum operations, and entanglement and classical communication across loosely integrated nodes under strict protocol-level ordering constraints. While Qoala and QNodeOS provide programming and execution abstractions for such applications, there is no compiler infrastructure that systematically lowers Qoala programs to executable node-level code while enabling optimization.\n  We present the first end-to-end compiler pipeline for Qoala quantum internet programs, built on an MLIR-based multi-IR architecture aligned with the Qoala execution model. On top of this pipeline we implement optimization passes and static analyses that target the dominant fidelity-loss mechanism in this setting --- qubit idle time during entanglement generation and classical communication.\n  We evaluate the compiler on a rotation-merging benchmark, blind quantum computing with both teleportation and remote state preparation, a ping-pong teleportation benchmark, and a multi-node GHZ-state generation benchmark, using density-matrix simulation and correlating the simulated success probability or correlation rate with our static metrics. Block reordering yields measurable fidelity gains in latency-dominated regimes, where qubit idle time during entanglement generation dominates the error budget, while compilation overhead remains modest. The IR-derived ESP reproduces the qualitative optimized vs unoptimized gap observed in simulation, making static analysis a practical proxy when comparing compilation strategies before running full-stack simulation.",
-    "authors": [
-      "Sacha Bernheim",
-      "Bart van der Vecht",
-      "Davide Ferrari",
-      "Diego Rivera",
-      "Stephanie Wehner"
-    ],
-    "publishedDate": "2026-12-18T14:26:51+00:00",
-    "updatedDate": "2026-12-18T14:26:51+00:00",
-    "arxivId": "2612.30850v1",
-    "url": "https://arxiv.org/abs/2612.30850v1",
-    "pdfUrl": "https://arxiv.org/pdf/2612.30850v1",
-    "source": "arXiv",
-    "platformTags": [
-      "General / Other"
-    ],
-    "themeTags": [
-      "Quantum Compilation",
-      "Benchmarking",
-      "Quantum Communication"
-    ],
-    "summaryShort": "Quantum internet applications integrate classical control, local quantum operations, and entanglement and classical communication across loosely integrated nodes under strict protocol-level ordering constraints.",
-    "summaryLong": "What it does: Quantum internet applications integrate classical control, local quantum operations, and entanglement and classical communication across loosely integrated nodes under strict protocol-level ordering constraints.\n\nWhy it matters: The work is relevant to broader quantum computing research and helps contextualize progress in the field.",
-    "importanceScore": 2,
-    "importanceReasons": [
-      "Mentions logical qubits, surface codes, or fault tolerance."
-    ]
-  },
-  {
-    "id": "2612.30843v1",
-    "title": "Practical Quantum Error Correction Decoding with Neutral-Atom Loss",
-    "abstract": "Decoding on neutral-atom quantum processors faces two challenges. Atom loss is a major error channel and induces correlations that are hard to model efficiently. Real-time sliding-window decoding requires a worst-case latency per window bounded by the $O$(1 ms) syndrome extraction cycle time. We address both with the Belief propagation Layered between Transformer (BLT) decoder. To model atom loss, we derive a loss-aware factor graph for belief propagation that treats the possible locations of each heralded loss as mutually exclusive. We also design a recurrence-free training framework that lets neural sliding-window decoders and belief propagation hand off in either direction at any window, so a neural decoder bounds the latency. BLT combines algorithmic and neural decoders into a practical design for real-time loss-aware sliding-window decoding. On [[144,12,12]] gross-code memories, BLT sustains a logical error rate per round below $10^{-9}$ over $10^6$ rounds at $p=0.1\\%$ under circuit-level noise with atom loss.",
-    "authors": [
-      "Ryan Liu",
-      "Zachary Mann",
-      "Lucas Tecot",
-      "Muzhou Ma",
-      "Cho-Jui Hsieh",
-      "Hsin-Yuan Huang",
-      "Aditya Bhardwaj"
-    ],
-    "publishedDate": "2026-12-18T14:23:11+00:00",
-    "updatedDate": "2026-12-18T14:23:11+00:00",
-    "arxivId": "2612.30843v1",
-    "url": "https://arxiv.org/abs/2612.30843v1",
-    "pdfUrl": "https://arxiv.org/pdf/2612.30843v1",
-    "source": "arXiv",
-    "platformTags": [
-      "General / Other"
-    ],
-    "themeTags": [
-      "Quantum Error Correction"
-    ],
-    "summaryShort": "Decoding on neutral-atom quantum processors faces two challenges.",
-    "summaryLong": "What it does: Decoding on neutral-atom quantum processors faces two challenges.\n\nWhy it matters: It is relevant to reliable logical qubits and improved quantum reliability.",
-    "importanceScore": 3,
-    "importanceReasons": [
-      "Related to quantum error correction or fault-tolerant quantum computing.",
-      "Mentions logical qubits, surface codes, or fault tolerance."
-    ]
-  },
-  {
-    "id": "2612.30783v1",
-    "title": "Simultaneous magic trapping for two atomic transitions via polarization engineering",
-    "abstract": "Magic trapping conditions, in which optical transitions become insensitive to the trapping-light intensity, are essential for the coherent manipulation of neutral atoms. Extending these conditions to multiple electronic states typically requires a careful choice of the trapping wavelength, imposing significant constraints on experimental implementations. Here, we demonstrate polarization-controlled triple-magic trapping of dysprosium in an optical dipole trap operating at 1064 nm. We independently characterize the scalar, vector, and tensor polarizabilities of the two excited states addressed by the narrow 626 nm and ultranarrow 741 nm transitions. By combining control over the trapping-light ellipticity and the orientation of the quantization axis, we identify and experimentally realize a configuration in which both transitions are simultaneously insensitive to the trapping intensity. The observed triple-magic condition is quantitatively predicted from the independently measured polarizabilities, without the introduction of additional adjustable parameters. Our results establish a versatile approach to multi-transition magic trapping based on polarization engineering rather than magic-wavelength selection, opening new possibilities for state-insensitive confinement, narrow-line cooling, and optical control of lanthanide atoms.",
-    "authors": [
-      "P. Sekhar",
-      "E. Solé Cardona",
-      "N. Antolini",
-      "A. Fioretti",
-      "C. Gabbanini",
-      "M. Lepers",
-      "G. Modugno",
-      "P. Lombardi",
-      "G. Ferioli"
-    ],
-    "publishedDate": "2026-12-18T13:45:11+00:00",
-    "updatedDate": "2026-12-18T13:45:11+00:00",
-    "arxivId": "2612.30783v1",
-    "url": "https://arxiv.org/abs/2612.30783v1",
-    "pdfUrl": "https://arxiv.org/pdf/2612.30783v1",
-    "source": "arXiv",
-    "platformTags": [
-      "Neutral Atoms / Rydberg"
-    ],
-    "themeTags": [
-      "General Theory"
-    ],
-    "summaryShort": "Magic trapping conditions, in which optical transitions become insensitive to the trapping-light intensity, are essential for the coherent manipulation of neutral atoms.",
-    "summaryLong": "What it does: Magic trapping conditions, in which optical transitions become insensitive to the trapping-light intensity, are essential for the coherent manipulation of neutral atoms.\n\nWhy it matters: The work is relevant to atom-array quantum computing and quantum simulation.",
-    "importanceScore": 1,
-    "importanceReasons": [
-      "No strong importance signals detected by the rule-based scorer."
-    ]
-  },
-  {
-    "id": "2612.30689v1",
-    "title": "Quantum Algorithms for Risk-Sensitive Bandits: Matching Upper and Lower Bounds for Quantum CVaR Estimation",
-    "abstract": "Multi-armed bandit algorithms decide which option to try next when each choice both yields an outcome and reveals information. Standard methods rank options by average reward, but finance, medicine, and safety-critical control care about lower-tail performance, average performance in the worst $α$ fraction of cases, formalized by the conditional value-at-risk. Quantum algorithms accelerate average-reward bandits, and risk-sensitive bandit theory is well developed classically, but the intersection has been empty. We give the first quantum algorithms for risk-sensitive bandits, with matching lower bounds. Our core primitive estimates conditional value-at-risk using quadratically fewer oracle queries than the analyzed classical sampling baseline, and an amplitude-aware refinement adds a further square-root advantage in the tail level by exploiting the fact that the estimated quantity is intrinsically small deep in the tail. Building on it we obtain best-arm identification that improves quadratically in the arm gap, a coherent variant whose query complexity matches our worst-case lower bound up to logarithmic factors, and regret with no polynomial gap dependence, with high probability and in expectation. Adversary-method lower bounds show the estimator is optimal in both parameters.",
-    "authors": [
-      "Vidur Jannapureddy",
-      "Huan-Hsin Tseng"
-    ],
-    "publishedDate": "2026-12-18T13:11:17+00:00",
-    "updatedDate": "2026-12-18T13:11:17+00:00",
-    "arxivId": "2612.30689v1",
-    "url": "https://arxiv.org/abs/2612.30689v1",
-    "pdfUrl": "https://arxiv.org/pdf/2612.30689v1",
-    "source": "arXiv",
-    "platformTags": [
-      "General / Other"
-    ],
-    "themeTags": [
-      "Quantum Algorithms"
-    ],
-    "summaryShort": "Multi-armed bandit algorithms decide which option to try next when each choice both yields an outcome and reveals information.",
-    "summaryLong": "What it does: Multi-armed bandit algorithms decide which option to try next when each choice both yields an outcome and reveals information.\n\nWhy it matters: It is relevant to computational applications of quantum devices.",
-    "importanceScore": 1,
-    "importanceReasons": [
-      "No strong importance signals detected by the rule-based scorer."
-    ]
-  },
-  {
-    "id": "2612.30517v1",
-    "title": "Learning an adaptive strategy for stabilizer measurements in quantum error-correcting codes",
-    "abstract": "Quantum error correction relies on repeated stabilizer measurements to detect errors, yet those measurement circuits are themselves noisy. Measuring too frequently adds gate and readout errors, while waiting too long allows idle errors to accumulate unobserved and leaves too little syndrome information for reliable decoding. Here we train a reinforcement-learning policy that adaptively chooses when and where to measure stabilizers based on the observed measurement history. Since adaptive schedules produce sparse, irregular records, we design STGNN-D, a spatiotemporal graph neural network with dual temporal attention that separates the background timeline from actual measurements, jointly serving both the policy and the decoder. In circuit-level simulations of rotated surface-code memories, the learned policy measures only 17% of stabilizers while reducing the storage-averaged logical error probability by about 30% relative to optimized periodic extraction and the best heuristic baseline. Two distinct measurement patterns emerge from reinforcement learning: sparse inspection of quiet stabilizers and dense follow-up after recent local events. These results establish adaptive measurement selection as a trainable component of quantum error correction that improves logical protection at low measurement overhead.",
-    "authors": [
-      "Xiaotian Nie",
-      "Yuqing Wang",
-      "Tao Zhang",
-      "Linghui Chen"
-    ],
-    "publishedDate": "2026-12-18T11:06:14+00:00",
-    "updatedDate": "2026-12-18T11:06:14+00:00",
-    "arxivId": "2612.30517v1",
-    "url": "https://arxiv.org/abs/2612.30517v1",
-    "pdfUrl": "https://arxiv.org/pdf/2612.30517v1",
-    "source": "arXiv",
-    "platformTags": [
-      "General / Other"
-    ],
-    "themeTags": [
-      "Quantum Error Correction"
-    ],
-    "summaryShort": "Quantum error correction relies on repeated stabilizer measurements to detect errors, yet those measurement circuits are themselves noisy.",
-    "summaryLong": "What it does: Quantum error correction relies on repeated stabilizer measurements to detect errors, yet those measurement circuits are themselves noisy.\n\nWhy it matters: It is relevant to reliable logical qubits and improved quantum reliability.",
-    "importanceScore": 3,
-    "importanceReasons": [
-      "Related to quantum error correction or fault-tolerant quantum computing.",
-      "Mentions logical qubits, surface codes, or fault tolerance."
-    ]
-  },
-  {
-    "id": "2612.30469v1",
-    "title": "Accelerated quantum Zeno dragging for ground state preparation of frustration-free Hamiltonians",
-    "abstract": "Quantum Zeno dragging (QZD) provides a quantum computing paradigm in which a quantum state is steered toward the solution of a computational problem by progressively sharpening the resolution implied by a set of measured observables. We extend QZD here beyond classical constraint-satisfaction problems to the quantum ground-state preparation of general frustration-free Hamiltonians that also allow entangled solutions. Furthermore, we develop an ancilla-assisted accelerated QZD algorithm for frustration-free Hamiltonians that exploits spectral-gap amplification, yielding a square-root improvement over the canonical QZD time-to-solution. We achieve this acceleration with a set of measurement operators that remains frustration-free throughout the evolution, allowing gap amplification to persist along the full preparation path. The resulting end-to-end runtime scales as $\\widetilde{\\mathcal{O}}(1/\\sqrtΔ)$, where $Δ$ denotes the minimum spectral gap along the path. We compare this with the $\\widetilde{\\mathcal{O}}(1/Δ_{\\mathrm{QA}})$ scaling for the standard transverse-field quantum annealing (QA) path. Numerical simulations on random 3-SAT instances indicate shorter time-to-solution for accelerated QZD on the hardest sampled cases, suggesting it may be a competitive algorithm.",
-    "authors": [
-      "Artem Mamichev",
-      "Thilo Scharnhorst",
-      "Yipei Zhang",
-      "Tathagata Karmakar",
-      "Alain Sarlette",
-      "Birgitta Whaley"
-    ],
-    "publishedDate": "2026-12-18T10:31:28+00:00",
-    "updatedDate": "2026-12-18T10:31:28+00:00",
-    "arxivId": "2612.30469v1",
-    "url": "https://arxiv.org/abs/2612.30469v1",
-    "pdfUrl": "https://arxiv.org/pdf/2612.30469v1",
-    "source": "arXiv",
-    "platformTags": [
-      "General / Other"
-    ],
-    "themeTags": [
-      "Quantum Algorithms"
-    ],
-    "summaryShort": "Quantum Zeno dragging (QZD) provides a quantum computing paradigm in which a quantum state is steered toward the solution of a computational problem by progressively sharpening the resolution implied by a set of measured...",
-    "summaryLong": "What it does: Quantum Zeno dragging (QZD) provides a quantum computing paradigm in which a quantum state is steered toward the solution of a computational problem by progressively sharpening the resolution implied by a set of measured...\n\nWhy it matters: It is relevant to computational applications of quantum devices.",
-    "importanceScore": 1,
-    "importanceReasons": [
-      "No strong importance signals detected by the rule-based scorer."
-    ]
-  },
-  {
-    "id": "2612.30468v1",
-    "title": "Quantum Computing of Ground- and Excited-State Electronic Properties of Donor-Acceptor Organic Photovoltaic Materials Using VQE and qEOM",
-    "abstract": "We report a quantum-computing simulation of ground- and excited-state properties of a donor-acceptor organic photovoltaic model based on 3-methylthiophene (P3MT), benzo[c][1,2,5]oxadiazole (BzOx), and 4,7-bis(thienyl)benzo[c][1,2,5]oxadiazole (T-BzOx-T) as a donor-acceptor-donor (D-A-D) repeat-unit proxy. Hartree-Fock calculations with the STO-3G basis were used to construct a two-electron/two-orbital (2e,2o) active space containing the HOMO and LUMO. The fermionic Hamiltonian was mapped using the ParityMapper with two-qubit symmetry reduction. Ground-state energies were obtained with a UCCSD-based variational quantum eigensolver (VQE), and low-lying excitation energies with quantum Equation-of-Motion (qEOM). VQE energies agree with exact diagonalization of identical reduced Hamiltonians within 0.000231 mHartree for the D-A-D system. The lowest singlet excitation energy decreases from 4.7262 eV for P3MT to 3.0362 eV for BzOx and 2.9778 eV for T-BzOx-T, corresponding to a red shift from about 262 to 416 nm. The D-A-D system has a larger ground-state dipole moment (3.3770 D), lower ionization potential (4.7655 eV), and lower triplet excitation energy (2.0171 eV) than the isolated donor. Expanding the active space from (2e,2o) to (4e,4o) lowers the D-A-D ground-state energy by about 2.0 mHartree (0.055 eV). A Scharber-model workflow gives an estimated open-circuit voltage of 2.42 V, treated only as a molecular-level methodological estimate. Runtime benchmarking shows that statevector VQE is about three times slower than exact diagonalization at two qubits and about 73 times slower at six qubits; therefore, no quantum advantage is claimed. The study provides a reproducible workflow linking molecular electronic structure, excited-state spectroscopy, and photovoltaic descriptors, while identifying active-space, basis-set, and solid-state limitations for quantitative materials prediction.",
-    "authors": [
-      "Nambury Surendra Babu"
-    ],
-    "publishedDate": "2026-12-18T10:31:15+00:00",
-    "updatedDate": "2026-12-18T10:31:15+00:00",
-    "arxivId": "2612.30468v1",
-    "url": "https://arxiv.org/abs/2612.30468v1",
-    "pdfUrl": "https://arxiv.org/pdf/2612.30468v1",
-    "source": "arXiv",
-    "platformTags": [
-      "General / Other"
-    ],
-    "themeTags": [
-      "Quantum Algorithms",
-      "Benchmarking"
-    ],
-    "summaryShort": "We report a quantum-computing simulation of ground- and excited-state properties of a donor-acceptor organic photovoltaic model based on 3-methylthiophene (P3MT), benzo[c][1,2,5]oxadiazole (BzOx), and 4,7-bis(thienyl)ben...",
-    "summaryLong": "What it does: We report a quantum-computing simulation of ground- and excited-state properties of a donor-acceptor organic photovoltaic model based on 3-methylthiophene (P3MT), benzo[c][1,2,5]oxadiazole (BzOx), and 4,7-bis(thienyl)ben...\n\nWhy it matters: It is relevant to computational applications of quantum devices.",
-    "importanceScore": 2,
-    "importanceReasons": [
-      "Mentions logical qubits, surface codes, or fault tolerance."
-    ]
-  },
-  {
-    "id": "2612.30462v1",
-    "title": "An End-to-End Cost Model and Evidence Framework for Quantum Advantage",
-    "abstract": "A primitive quantum speedup becomes an end-to-end advantage only if it survives the costs of constructing, loading, running and reading out the computation, relative to a classical procedure for the same task. End-to-end analyses have exposed these costs for particular applications, but charging both procedures by the same rules and deciding what incomplete bounds support have not been combined in a general procedure. This work derives an end-to-end cost model from classical and quantum computational workflows. On a common reference machine, the model separates construction, per-run execution and classical postprocessing, charges each at its required frequency, accounts for reuse and runs of unequal cost, and applies one formula to both procedures. An assessment framework built on this model fixes a comparable task contract, infers speedup bounds from upper and lower cost bounds, assigns a scoped verdict with a speedup type or ceiling, diagnoses the limiting mechanism and names the evidence missing from undecided comparisons. Two analytical results give task-wide ceilings: an interface ceiling, and a transfer of randomized query lower bounds to hybrid procedures whose input reaches the quantum processor only through classical reads. A manual audit of 100 algorithm-contract records establishes 16 advantages, all query separations, bounds 28 records by ceilings, and finds that the available evidence leaves every end-to-end speedup type undetermined. Written as a frozen prompt and applied blind, the rules reproduce 82 of the 100 audited verdicts (Cohen's $κ=0.77$) and yield contract-scoped assessments of the 96 entries of the Quantum Algorithm Zoo.",
-    "authors": [
-      "Pablo Herrero Gómez",
-      "Antonio Jimeno Morenilla",
-      "Francisco Pujol-López",
-      "Higinio Mora"
-    ],
-    "publishedDate": "2026-12-18T10:27:35+00:00",
-    "updatedDate": "2026-12-18T10:27:35+00:00",
-    "arxivId": "2612.30462v1",
-    "url": "https://arxiv.org/abs/2612.30462v1",
-    "pdfUrl": "https://arxiv.org/pdf/2612.30462v1",
-    "source": "arXiv",
-    "platformTags": [
-      "General / Other"
-    ],
-    "themeTags": [
-      "Quantum Algorithms"
-    ],
-    "summaryShort": "A primitive quantum speedup becomes an end-to-end advantage only if it survives the costs of constructing, loading, running and reading out the computation, relative to a classical procedure for the same task.",
-    "summaryLong": "What it does: A primitive quantum speedup becomes an end-to-end advantage only if it survives the costs of constructing, loading, running and reading out the computation, relative to a classical procedure for the same task.\n\nWhy it matters: It is relevant to computational applications of quantum devices.",
-    "importanceScore": 2,
-    "importanceReasons": [
-      "Mentions logical qubits, surface codes, or fault tolerance."
-    ]
-  },
-  {
-    "id": "2612.30250v1",
-    "title": "Competing nonlinearities in atom-based quantum transduction",
-    "abstract": "Efficient and high-fidelity transduction of quantum information between microwave and optical frequencies would enable novel architectures for large-scale quantum computing and networking. Quantum transducers that employ atomic ensembles in solids (e.g. Er$^{3+}$ or Yb$^{3+}$) require a strong optical drive to bridge the large spectral gap between the two frequency regimes. However, this drive can induce unwanted parasitic processes that limit the quality of transduction. Here we present a compact, generalized framework, based on a multi-parameter Schrieffer-Wolff method, that allows us to characterize the effective microwave-optical interaction terms of an atom-based transducer to arbitrary order. We focus on the impact of off-resonant two-mode squeezing, and a family of Kerr-like nonlinearities. We investigate their impact on the efficiency and fidelity of transduction of number states, coherent states, and Gottesman-Kitaev-Preskill states, identifying parameter regimes where these effects may be mitigated. Our work provides deeper insights into the challenges to be faced in realizing atom-based transducers, as well as future opportunities for sharing large-scale photonic resource states across widely-separated frequency regimes.",
-    "authors": [
-      "James C. Bainbridge",
-      "Thomas B. Smith",
-      "Gargi Tyagi",
-      "John G. Bartholomew",
-      "Andrew C. Doherty",
-      "Michael J. Steel",
-      "Mikolaj K. Schmidt"
-    ],
-    "publishedDate": "2026-12-18T07:54:31+00:00",
-    "updatedDate": "2026-12-18T07:54:31+00:00",
-    "arxivId": "2612.30250v1",
-    "url": "https://arxiv.org/abs/2612.30250v1",
-    "pdfUrl": "https://arxiv.org/pdf/2612.30250v1",
-    "source": "arXiv",
-    "platformTags": [
-      "Photonic Quantum Computing"
-    ],
-    "themeTags": [
-      "Benchmarking"
-    ],
-    "summaryShort": "Efficient and high-fidelity transduction of quantum information between microwave and optical frequencies would enable novel architectures for large-scale quantum computing and networking.",
-    "summaryLong": "What it does: Efficient and high-fidelity transduction of quantum information between microwave and optical frequencies would enable novel architectures for large-scale quantum computing and networking.\n\nWhy it matters: The work is relevant to optical quantum information processing.",
-    "importanceScore": 2,
-    "importanceReasons": [
-      "Addresses scaling or large-scale quantum computing architecture."
-    ]
-  },
-  {
-    "id": "2612.30042v1",
-    "title": "A Framework for Compositional Verification of LOCC Quantum Protocols",
-    "abstract": "Local Operations and Classical Communication (LOCC) protocols are fundamental to distributed quantum computation and quantum networking. In LOCC, parties may share entangled qubits in advance, perform quantum operations on their own qubits, and coordinate only through classical messages. Such protocols enable quantum-state transfer and entanglement-assisted gates between remote quantum processors. Verifying these protocols is essential, and it requires showing that the local actions of all parties, in every order the messages permit, jointly establish the intended global properties. Existing approaches verify communicating processes through behavioral equivalence or compose proofs of input-output properties for computation and communication steps under mutually exclusive Boolean guards.\n  We propose LocQHL, a compositional Hoare logic that combines proofs of computation and communication to establish quantitative input-output guarantees under nondeterministic communication choices. Our distributed operational semantics separates scheduling nondeterminism from quantum measurement branching. On top of this semantics, we develop a proof system using classical-quantum (cq) assertions for local reasoning even when the global state is entangled. We prove soundness for both partial and total correctness. We also establish relative completeness under a compatibility condition that allows overlapping guards.\n  We demonstrate the framework on canonical LOCC benchmarks, including quantum teleportation, entanglement swapping, and BBPSSW entanglement distillation. VeriLocQ, the first automated verifier for a Hoare logic of LOCC protocols, derives the Hoare triples of these protocols from their annotated programs. A Rocq artifact mechanizes the semantics, the proof rules, the soundness and completeness theorems, and the protocol proofs.",
-    "authors": [
-      "Le Chang",
-      "Kevin Ye",
-      "Junyi Liu",
-      "Xiaodi Wu",
-      "Mingsheng Ying",
-      "Runzhou Tao"
-    ],
-    "publishedDate": "2026-12-18T04:56:00+00:00",
-    "updatedDate": "2026-12-18T04:56:00+00:00",
-    "arxivId": "2612.30042v1",
-    "url": "https://arxiv.org/abs/2612.30042v1",
-    "pdfUrl": "https://arxiv.org/pdf/2612.30042v1",
-    "source": "arXiv",
-    "platformTags": [
-      "General / Other"
-    ],
-    "themeTags": [
-      "Benchmarking",
-      "Quantum Communication"
-    ],
-    "summaryShort": "Local Operations and Classical Communication (LOCC) protocols are fundamental to distributed quantum computation and quantum networking.",
-    "summaryLong": "What it does: Local Operations and Classical Communication (LOCC) protocols are fundamental to distributed quantum computation and quantum networking.\n\nWhy it matters: The work is relevant to broader quantum computing research and helps contextualize progress in the field.",
-    "importanceScore": 2,
-    "importanceReasons": [
-      "Mentions logical qubits, surface codes, or fault tolerance."
-    ]
-  },
-  {
-    "id": "2612.29986v1",
-    "title": "A scaling law for logical gate error in color codes",
-    "abstract": "Quantum error correction safeguards computations through repeated correction rounds, although each round constitutes a noisy circuit. Determining the frequency of corrections is a fundamental design decision in fault-tolerant quantum computing. A recent experiment involving neutral atoms characterized the error of a logical gate at a specific code distance using a straightforward two-term law, which considers the correction interval as the number of logical gates between two rounds. This study examines the applicability of this law across various code distances and explores its implications. The law incorporates the fault content of a single logical gate and that of a single correction round, with an exponent determined by the code distance. Through randomized benchmarking of two logical qubits in simulated color codes across six distances, we demonstrate that the law accurately describes error over a broad range of intervals. The law provides the optimal interval in a closed form, which decreases as the code size increases, due to the heightened sensitivity of larger codes to faults accumulating between rounds. A correction round incurs a cost equivalent to multiple logical gates, attributed to check faults propagating to data qubits. When gate noise is altered independently, the optimal interval adjusts as predicted by the law, which is applicable to decoders utilizing the complete syndrome history. We envision that this law, whose two parameters can be measured on current hardware, will serve as a practical rule for scheduling error correction as fault-tolerant quantum computers scale to larger codes.",
-    "authors": [
-      "Ziqing Guo",
-      "Ziwen Pan",
-      "Jan Balewski"
-    ],
-    "publishedDate": "2026-12-18T03:46:07+00:00",
-    "updatedDate": "2026-12-18T03:46:07+00:00",
-    "arxivId": "2612.29986v1",
-    "url": "https://arxiv.org/abs/2612.29986v1",
-    "pdfUrl": "https://arxiv.org/pdf/2612.29986v1",
-    "source": "arXiv",
-    "platformTags": [
-      "Neutral Atoms / Rydberg"
-    ],
-    "themeTags": [
-      "Quantum Error Correction",
-      "Fault-Tolerant Quantum Computing",
-      "Benchmarking"
-    ],
-    "summaryShort": "Quantum error correction safeguards computations through repeated correction rounds, although each round constitutes a noisy circuit.",
-    "summaryLong": "What it does: Quantum error correction safeguards computations through repeated correction rounds, although each round constitutes a noisy circuit.\n\nWhy it matters: The work is relevant to atom-array quantum computing and quantum simulation. It is relevant to reliable logical qubits and improved quantum reliability.",
-    "importanceScore": 3,
-    "importanceReasons": [
-      "Related to quantum error correction or fault-tolerant quantum computing.",
-      "Mentions logical qubits, surface codes, or fault tolerance."
-    ]
-  },
-  {
-    "id": "2612.31381v1",
-    "title": "Benchmarking Measurement-Based and Measurement-Free Quantum Error Correction: Logical Correctness, Hardware Performance, and Fault Sensitivity",
-    "abstract": "Measurement-based (MB) quantum error correction employs syndrome measurements and classical feed-forward, whereas measurement-free (MF) recovery uses syndrome-conditioned coherent operations. We experimentally benchmark both approaches using three-qubit repetition and nine-qubit Shor codes on IBM superconducting processors. For the three-qubit codes, MB achieves higher aggregate population fidelity, while the angular bit-flip fidelity difference is not statistically resolved. For the nine-qubit Shor code, conventional Exact MF achieves mean population and full-state fidelities of 0.8435 and 0.6125, compared with 0.7881 and 0.5459 for MB, respectively, in separate hardware campaigns. In an independent six-state, single-error-location benchmark, decode-first MF increases mean full-state fidelity from 0.6359 to 0.8529 relative to conventional Exact MF, while reducing CZ count by 76.03\\% and transpiled circuit depth by 69.22\\%. Within this benchmark, fidelity gains associated with recovery ordering exceed the corresponding MB-MF differences. Ideal recovery controls and circuit-level fault analysis distinguish logical correctness, population agreement, full-state preservation, and fault tolerance. Although hardware and compilation differences preclude an architecture-only causal interpretation, these results highlight recovery ordering as a key design consideration for hardware-efficient terminal logical recovery.",
-    "authors": [
-      "Pradip Bhattarai",
-      "Sangchul Oh"
-    ],
-    "publishedDate": "2026-12-18T00:30:09+00:00",
-    "updatedDate": "2026-12-18T00:30:09+00:00",
-    "arxivId": "2612.31381v1",
-    "url": "https://arxiv.org/abs/2612.31381v1",
-    "pdfUrl": "https://arxiv.org/pdf/2612.31381v1",
-    "source": "arXiv",
-    "platformTags": [
-      "Superconducting Qubits"
-    ],
-    "themeTags": [
-      "Quantum Error Correction",
-      "Quantum Algorithms",
-      "Quantum Compilation",
-      "Benchmarking"
-    ],
-    "summaryShort": "Measurement-based (MB) quantum error correction employs syndrome measurements and classical feed-forward, whereas measurement-free (MF) recovery uses syndrome-conditioned coherent operations.",
-    "summaryLong": "What it does: Measurement-based (MB) quantum error correction employs syndrome measurements and classical feed-forward, whereas measurement-free (MF) recovery uses syndrome-conditioned coherent operations.\n\nWhy it matters: The work is relevant to circuit-based quantum processors. It is relevant to reliable logical qubits and improved quantum reliability. It is relevant to computational applications of quantum devices.",
-    "importanceScore": 4,
-    "importanceReasons": [
-      "Related to quantum error correction or fault-tolerant quantum computing.",
-      "Mentions logical qubits, surface codes, or fault tolerance.",
-      "Describes an experimental platform or processor."
-    ]
-  },
-  {
-    "id": "2612.29725v1",
-    "title": "Shelob: Optimized Semantically Correct Lattice Surgery Compilation with ZX",
-    "abstract": "Quantum computing is entering a regime of fault-tolerant quantum computing (FTQC), characterized by performing reliable computation on inherently noisy quantum hardware by utilizing error-correction schemes such as the surface code. The leading protocol for computation on surface codes is lattice surgery, which involves \"merges\" and \"splits\" of surface code blocks resulting in stochastic corrections that later operations must account for. Most existing lattice surgery compilers do not account for merge corrections and schedule operations before the merges whose corrections they depend on, resulting in invalid surface code schedules. We present Shelob, the first routing-level surface code compiler that schedules by Pauli flow, taking full advantage of lattice surgery while remaining valid under merge corrections. To achieve this, Shelob lowers an input circuit to a semantically equivalent graph, identifies a dependency-respecting layered schedule, then routes lattice surgery operations using 3D routing techniques. Shelob's schedules are validated for equivalence and correctability and compared against four state-of-the-art compilers. Shelob performs $1.48\\times$ to $2.72\\times$ better than all other tools and validates each schedule against the input circuit and its Pauli flow, which together show it is correct on every measurement outcome.",
-    "authors": [
-      "Paige Raun",
-      "Mattias Ehatamm",
-      "Runzhou Tao"
-    ],
-    "publishedDate": "2026-12-17T22:03:52+00:00",
-    "updatedDate": "2026-12-17T22:03:52+00:00",
-    "arxivId": "2612.29725v1",
-    "url": "https://arxiv.org/abs/2612.29725v1",
-    "pdfUrl": "https://arxiv.org/pdf/2612.29725v1",
-    "source": "arXiv",
-    "platformTags": [
-      "General / Other"
-    ],
-    "themeTags": [
-      "Quantum Error Correction",
-      "Fault-Tolerant Quantum Computing",
-      "Quantum Compilation"
-    ],
-    "summaryShort": "Quantum computing is entering a regime of fault-tolerant quantum computing (FTQC), characterized by performing reliable computation on inherently noisy quantum hardware by utilizing error-correction schemes such as the s...",
-    "summaryLong": "What it does: Quantum computing is entering a regime of fault-tolerant quantum computing (FTQC), characterized by performing reliable computation on inherently noisy quantum hardware by utilizing error-correction schemes such as the s...\n\nWhy it matters: It is relevant to reliable logical qubits and improved quantum reliability.",
-    "importanceScore": 3,
-    "importanceReasons": [
-      "Related to quantum error correction or fault-tolerant quantum computing.",
-      "Mentions logical qubits, surface codes, or fault tolerance."
-    ]
-  },
-  {
-    "id": "2612.29527v1",
-    "title": "Efficient Quantum Legendre Readout of Differentiable Functions and Applications to Partial Differential Equations",
-    "abstract": "Quantum algorithms for partial differential equations are among the most promising applications of fault-tolerant quantum computers. Since they usually encode the solution in the amplitudes of an $n$-qubit state, reading it out by sampling requires a number of measurements exponential in $n$, which can cancel the speedup. Although the solution is unknown, its regularity can often be predicted from the problem itself, without solving it. Using only this a priori information, we introduce quantum Legendre readout (QLR), which reconstructs the solution from its overlaps with quantum states encoding Legendre polynomials. For a complex-valued function sampled on a uniform grid of $2^{n}$ points, whose $k$-th derivative has bounded variation, QLR returns an $\\varepsilon$-approximation with $\\tilde{O}(\\varepsilon^{-1-3/(2k+1)})$ queries to the solver in the 2-norm and $\\tilde{O}(\\varepsilon^{-1-5/(2k-1)})$ in the uniform norm, using $O(n+\\log\\varepsilon^{-1})$ ancillas in both cases. Unlike other efficient methods in the literature, QLR requires no periodicity, sign or particular boundary conditions. It extends to functions of $d$ variables with square-integrable mixed derivatives of order $k$, using $\\tilde{O}(k^{3d/2}\\varepsilon^{-1-3/(2k)})$ queries and $O(dn+\\log\\varepsilon^{-1})$ ancillas. The exponent of $\\varepsilon$ is thus independent of the dimension $d$, whereas the best previously proved exponent grows linearly with it. Finally, we test QLR on published three-dimensional direct numerical simulations of three wall-bounded turbulent flows (channel, Couette and duct), at Reynolds numbers up to $Re_τ=5186$. These are canonical models of the turbulence that causes friction drag on vehicles and in pipelines. To read their mean velocities, QLR needs at least $130$ times fewer queries than the best published method at $\\varepsilon=10^{-3}$, and up to $4100$ times fewer at $10^{-4}$.",
-    "authors": [
-      "David Aguirre",
-      "Mikel Sanz"
-    ],
-    "publishedDate": "2026-12-17T19:00:11+00:00",
-    "updatedDate": "2026-12-17T19:00:11+00:00",
-    "arxivId": "2612.29527v1",
-    "url": "https://arxiv.org/abs/2612.29527v1",
-    "pdfUrl": "https://arxiv.org/pdf/2612.29527v1",
-    "source": "arXiv",
-    "platformTags": [
-      "General / Other"
-    ],
-    "themeTags": [
-      "Fault-Tolerant Quantum Computing",
-      "Quantum Algorithms"
-    ],
-    "summaryShort": "Quantum algorithms for partial differential equations are among the most promising applications of fault-tolerant quantum computers.",
-    "summaryLong": "What it does: Quantum algorithms for partial differential equations are among the most promising applications of fault-tolerant quantum computers.\n\nWhy it matters: It is relevant to computational applications of quantum devices.",
-    "importanceScore": 3,
-    "importanceReasons": [
-      "Related to quantum error correction or fault-tolerant quantum computing.",
-      "Mentions logical qubits, surface codes, or fault tolerance."
-    ]
-  },
-  {
-    "id": "2612.29517v1",
-    "title": "A comprehensive quantum information module for Qibo",
-    "abstract": "We present quantum_info, the quantum information module of Qibo, an open-source, full-stack framework for quantum simulation, hardware control, and calibration. It provides random ensembles of states, unitaries, and channels; figures of merit for states, channels, and parametrised circuits; entropies and entanglement measures; conversions among six channel representations; quantum networks; and backend-agnostic linear algebra. We also describe two simulators built around it: the CliffordBackend, which evolves stabiliser tableaux, and the HammingWeightBackend, which efficiently simulates Hamming-weight-preserving circuits. Almost every function is written once against the Qibo backend interface and runs unchanged on multi-threaded CPUs, GPUs, and differentiable backends. We describe the design, illustrate each component with short examples, and benchmark against other open-source libraries. Finally, we demonstrate these components in three applications: a 150-qubit portfolio optimisation, the prediction of barren plateaus from dynamical Lie algebras, and the certification of noisy Greenberger--Horne--Zeilinger states on thousands of qubits.",
-    "authors": [
-      "Renato M. S. Farias",
-      "Andrea Papaluca",
-      "Alejandro Sopena",
-      "André J. Ferreira-Martins",
-      "Yelyzaveta Kolesnyk",
-      "Raghavendra D. Peddinti",
-      "Ingo Roth",
-      "Thais L. Silva",
-      "Leandro Aolita",
-      "Stefano Carrazza"
-    ],
-    "publishedDate": "2026-12-17T19:00:06+00:00",
-    "updatedDate": "2026-12-17T19:00:06+00:00",
-    "arxivId": "2612.29517v1",
-    "url": "https://arxiv.org/abs/2612.29517v1",
-    "pdfUrl": "https://arxiv.org/pdf/2612.29517v1",
-    "source": "arXiv",
-    "platformTags": [
-      "General / Other"
-    ],
-    "themeTags": [
-      "Quantum Algorithms",
-      "Quantum Simulation",
-      "Quantum Control",
-      "Quantum Communication"
-    ],
-    "summaryShort": "We present quantum_info, the quantum information module of Qibo, an open-source, full-stack framework for quantum simulation, hardware control, and calibration.",
-    "summaryLong": "What it does: We present quantum_info, the quantum information module of Qibo, an open-source, full-stack framework for quantum simulation, hardware control, and calibration.\n\nWhy it matters: It is relevant to computational applications of quantum devices. It is relevant to simulating quantum many-body systems.",
-    "importanceScore": 3,
-    "importanceReasons": [
-      "Mentions logical qubits, surface codes, or fault tolerance.",
-      "Addresses scaling or large-scale quantum computing architecture."
     ]
   }
 ]
